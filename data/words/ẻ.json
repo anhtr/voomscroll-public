@@ -1,0 +1,5 @@
+{"schema": 2, "entries": {
+"ẻ": {"pos":[{"name":"Verb","etymology":["(verb): See ",{"vi":"ỉa"},". Diphthongization did not take place, thus the conservative monophthong was preserved."],"senses":[{"gloss":["alternative form of ",{"vi":"ỉa"}," (“to take a poop, to shit”)"]}]},{"name":"Letter","senses":[{"gloss":["The letter ",{"vi":"e"}," with the hook above."]}]}]},
+"ẻm": {"pos":[{"name":"Pronoun","senses":[{"gloss":["they/them, that person who's a little younger than me"],"labels":["southern Vietnam","in the singular","polite","certain regions of","Thanh Hoá"]},{"gloss":["they/them, that student who's younger than me as a teacher"],"labels":["southern Vietnam","in the singular","polite","certain regions of","Thanh Hoá"]}],"syn":["em ấy"]}]},
+"ẻo lả": {"pos":[{"name":"Adjective","senses":[{"gloss":["weak (from lack of strength); puny; feeble"],"labels":["ideophonic"]},{"gloss":["graceful; slender; delicate"],"labels":["ideophonic"]}]}]}
+}}

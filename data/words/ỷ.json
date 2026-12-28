@@ -1,0 +1,5 @@
+{"schema": 2, "entries": {
+"ỷ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ",{"vi":"y"}," in hỏi tone."]}]},{"name":"Verb","etymology":["Sino-Vietnamese word from ",{"han":"倚"}," (“to lean; to rely”)."],"senses":[{"gloss":["to rely; compare ",{"vi":"dựa"}," (“to lean; to rely”)"],"labels":["derogatory"],"examples":[{"vi":"ỷ (lại) vào","en":"to rely on"},{"vi":"thói ỷ lại","en":"(the bad habit/the disapprovable conduct of) reliance"},{"vi":"ỷ y","en":"to be very reassured"},{"vi":"Nó ỷ nó có bố là tai to mặt lớn.","en":"She's so full of herself thanks to her powerful father."},{"vi":"Ỷ Thiên Đồ Long kí","en":"The Chronicles of the Heaven-Reliant Sword and the Dragon-Slaying Saber"}]}]}]},
+"ỷ lại": {"etymology":["Sino-Vietnamese word from ",{"han":"倚賴"},", composed of ",{"han":"倚"}," (“to rely”) and ",{"han":"賴"}," (“to rely”)."],"pos":[{"name":"Verb","senses":[{"gloss":["to be overreliant on something"],"labels":["derogatory"],"examples":[{"vi":"quen thói ỷ lại","en":"to be too used to being reliant on something"}]}]}]},
+"ỷ y": {"pos":[{"name":"Adjective","senses":[{"gloss":["complacent; reassured"]}]}]}
+}}

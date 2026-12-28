@@ -1,0 +1,5 @@
+{"schema": 2, "entries": {
+"ạ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ",{"vi":"a"}," with the underdot."]}]},{"name":"Particle","senses":[{"gloss":["Used at the end of the sentence to express formality or politeness, usually to older people"],"labels":["usually","polite"],"examples":[{"vi":"Chào cụ ạ!","en":"Hi! (to an elderly person)"}]}]},{"name":"Verb","senses":[{"gloss":["to use the particle ạ when speaking to someone"],"labels":["Northern Vietnam"],"examples":[{"vi":"Con hư quá! Phải ạ chú đi chứ!","en":"That's not polite of you! Don't forget to use ạ!"}]}]}],"usage_notes":[["In North Central dialects, traditional speech generally relies on other politeness strategies rather than on sentence-final particles."],["In South Central and Southern dialects, the sentence-initial particle ",{"vi":"dạ"}," is used instead."]]},
+"ạ ơi": {"pos":[{"name":"Interjection","senses":[{"gloss":["a sound made when singing a baby to sleep"],"syn":["à ơi"]}]}]},
+"ạch": {"etymology":["From onomatopoeia."],"pos":[{"name":"Noun","senses":[{"gloss":["a flop; whack; smack (especially of a falling object)"],"labels":["sound"]}]}]}
+}}

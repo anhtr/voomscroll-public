@@ -1,0 +1,8 @@
+{"schema": 2, "entries": {
+"ầm": {"pos":[{"name":"Adjective","senses":[{"gloss":["Describes a loud, low-pitched and echoing sound: thundering; roaring; rumbling"],"labels":["onomatopoeia"]},{"gloss":["noisy; boisterous"]}]}]},
+"ầm vang": {"etymology":[{"vi":"ầm"}," (“noisy, boisterous”) + ",{"vi":"vang"}," (“echo”)."],"pos":[{"name":"Adjective","senses":[{"gloss":["reverberant; resonant; resounding"]}]}]},
+"ầm ầm": {"notes":[["reduplication of ",{"vi":"ầm"}]],"pos":[{"name":"Adjective","senses":[{"gloss":["Describes a loud, low-pitched and echoing sound: thundering; roaring; rumbling"],"labels":["onomatopoeia"]},{"gloss":["noisy; boisterous"]}]}]},
+"ầm ĩ": {"etymology":["Reduplication of ",{"vi":"ầm"},"."],"pos":[{"name":"Adjective","senses":[{"gloss":["noisy, loud; clamourous"],"examples":[{"vi":"sự ầm ĩ","en":"fuss"}]}]}]},
+"ầ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ",{"vi":"â"}," with the grave accent."]}]}]},
+"ầu ơ": {"pos":[{"name":"Interjection","senses":[{"gloss":["Placed at the beginning of a stanza in lullabies"],"examples":[{"vi":"Ầu ơ ví dầu cầu ván đóng đinh....","en":"Sleep tight my child, if there's a wooden plank bridge held together merely by nails..."}]}]}]}
+}}

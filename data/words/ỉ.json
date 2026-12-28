@@ -1,0 +1,11 @@
+{"schema": 2, "entries": {
+"ỉa": {"etymology":["From Proto-Vietic *ʔɛh (“to defecate; faeces”). Cognate with Muong Bi é. Compare Pacoh éh."],"pos":[{"name":"Verb","senses":[{"gloss":["to (take a) shit"],"labels":["Northern Vietnam","Southern Vietnam","informal"],"syn":["ị","đại tiện"]}]}]},
+"ỉa ra quần": {"pos":[{"name":"Verb","senses":[{"gloss":["to shit one's pants, especially because of fright"],"labels":["informal"],"syn":["ỉa đùn"]}]}]},
+"ỉa chảy": {"etymology":[{"vi":"ỉa"}," + ",{"vi":"chảy"},"."],"pos":[{"name":"Verb","senses":[{"gloss":["to have diarrhoea"],"syn":["tiêu chảy"]}]}]},
+"ỉ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter i in hỏi tone."]}]}]},
+"ỉa đùn": {"pos":[{"name":"Verb","senses":[{"gloss":["to shit one's pants"],"labels":["informal"],"syn":["ỉa ra quần","ị đùn"]}]}]},
+"ỉm": {"pos":[{"name":"Verb","senses":[{"gloss":["to hush up"]}]}]},
+"ỉn": {"etymology":["Onomatopoeic. Compare ",{"vi":"ủn ỉn"},"."],"pos":[{"name":"Noun","senses":[{"gloss":["pig"],"labels":["colloquial","humorous"]}],"syn":["lợn","heo"]}]},
+"ỉu": {"pos":[{"name":"Adjective","senses":[{"gloss":["soft (due to having a high moisture content); doughy; soggy"],"labels":["of foods"]},{"gloss":["in low spirits; gloomy; sad; blue"],"labels":["colloquial"]}]}]},
+"ỉu xìu": {"etymology":[{"vi":"ỉu"}," + ",{"vi":"xìu"},"."],"pos":[{"name":"Adjective","senses":[{"gloss":["soggy"],"labels":["of foods"]},{"gloss":["sad; in low spirit; demotivated"],"labels":["colloquial"]}]}]}
+}}

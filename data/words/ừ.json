@@ -1,0 +1,5 @@
+{"schema": 2, "entries": {
+"ừ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ư in huyền tone."]}]},{"name":"Particle","senses":[{"gloss":["yeah"],"labels":["colloquial","to an affirmative question"],"syn":["ờ"]},{"gloss":["nope"],"labels":["colloquial","to a negative question"],"syn":["ờ"]}]},{"name":"Verb","senses":[{"gloss":["to express agreement"],"labels":["colloquial"]}]}],"usage_notes":[["The initial particle ừ used in a reply signals a speech addressed to someone with whom the speaker is familiar."]]},
+"ừm": {"pos":[{"name":"Interjection","senses":[{"gloss":["um"]}]},{"name":"Particle","senses":[{"gloss":["yeah"],"labels":["colloquial","to an affirmative question"],"syn":["ừ","ờ"]},{"gloss":["nope"],"labels":["colloquial","to a negative question"],"syn":["ừ","ờ"]}]}]},
+"ừa": {"pos":[{"name":"Particle","senses":[{"gloss":["alternative form of ",{"vi":"ừ"}," (“yeah, yes”)"],"labels":["colloquial"]}]}]}
+}}

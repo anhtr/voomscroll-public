@@ -1,0 +1,4 @@
+{"schema": 2, "entries": {
+"ề": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ê in huyền tone"]}]}]},
+"ềnh": {"pos":[{"name":"Verb","senses":[{"gloss":["to stick out, to swell"],"labels":["colloquial"]}],"syn":["ễnh"]},{"name":"Adjective","senses":[{"gloss":["to lie down at full length, usually taking up excessive amounts of space"],"labels":["colloquial"],"examples":[{"vi":"nằm ềnh ra","en":"to flop down"}]}]}]}
+}}

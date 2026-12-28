@@ -1,0 +1,1757 @@
+{
+  "work": "Best of Vietnamese Wikipedia",
+  "source": {
+    "title": "Best of Vietnamese Wikipedia",
+    "author": "Vietnamese Wikipedia contributors",
+    "year": null,
+    "url": "https://vi.wikipedia.org",
+    "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/. Licensor: the Vietnamese Wikipedia contributors to each article, listed in its page history, which each revision address below links. The licence was read in the footer of every pinned page as copied (\"Văn bản được phát hành theo Giấy phép Creative Commons Ghi công–Chia sẻ tương tự\"), 2026-12-13 and 2026-12-15. Articles, each its opening section only, as pinned: Bánh mì Việt Nam, revision 75826976 of 2026-11-25T05:50:05Z, https://vi.wikipedia.org/w/index.php?title=Bánh_mì_Việt_Nam&oldid=75826976; Xoài lắc, revision 75691439 of 2026-11-03T13:26:16Z, https://vi.wikipedia.org/w/index.php?title=Xoài_lắc&oldid=75691439; Nhà hát Lớn Hà Nội, revision 75852554 of 2026-12-01T07:35:20Z, https://vi.wikipedia.org/w/index.php?title=Nhà_hát_Lớn_Hà_Nội&oldid=75852554; Song lang (phim), revision 74961932 of 2026-04-15T01:33:27Z, https://vi.wikipedia.org/w/index.php?title=Song_lang_(phim)&oldid=74961932; Bưu điện Hà Nội, revision 75829032 of 2026-11-26T02:21:47Z, https://vi.wikipedia.org/w/index.php?title=Bưu_điện_Hà_Nội&oldid=75829032; Phố cổ Hội An, revision 75863169 of 2026-12-04T02:24:51Z, https://vi.wikipedia.org/w/index.php?title=Phố_cổ_Hội_An&oldid=75863169; Kiến trúc Đà Lạt, revision 75775467 of 2026-11-21T18:45:10Z, https://vi.wikipedia.org/w/index.php?title=Kiến_trúc_Đà_Lạt&oldid=75775467; Viện Viễn Đông Bác cổ, revision 75792808 of 2026-11-22T12:54:17Z, https://vi.wikipedia.org/w/index.php?title=Viện_Viễn_Đông_Bác_cổ&oldid=75792808; Đà Lạt, revision 75859401 of 2026-12-03T09:19:42Z, https://vi.wikipedia.org/w/index.php?title=Đà_Lạt&oldid=75859401; Hồ Dầu Tiếng, revision 75853728 of 2026-12-01T15:03:23Z, https://vi.wikipedia.org/w/index.php?title=Hồ_Dầu_Tiếng&oldid=75853728; Opera Việt Nam, revision 75576399 of 2026-09-22T02:35:45Z, https://vi.wikipedia.org/w/index.php?title=Opera_Việt_Nam&oldid=75576399; Lịch sử Đà Lạt, revision 75842377 of 2026-11-29T11:09:57Z, https://vi.wikipedia.org/w/index.php?title=Lịch_sử_Đà_Lạt&oldid=75842377; Dòng máu anh hùng, revision 75868855 of 2026-12-06T04:36:52Z, https://vi.wikipedia.org/w/index.php?title=Dòng_máu_anh_hùng&oldid=75868855. Changed: only the opening section of each article is used; citation markers, the infobox, images, captions and hatnotes are left out; the Vietnamese is otherwise unchanged except as recorded in `corrections`. The English translation and the glosses are adaptations, released under CC BY-SA 4.0 as ShareAlike requires (LICENSE 2(h)).",
+    "corrections": {
+      "typos": []
+    },
+    "articles": [
+      {
+        "chapter_number": 1,
+        "title": "Bánh mì Việt Nam",
+        "authors": "Vietnamese Wikipedia contributors",
+        "url": "https://vi.wikipedia.org/w/index.php?title=Bánh_mì_Việt_Nam&oldid=75826976",
+        "oldid": 75826976,
+        "revision_utc": "2026-11-25T05:50:05Z",
+        "tier_at_copy": "featured",
+        "license": "CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "opening section only; citation markers, infobox, images and hatnotes left out; translated into English and glossed, the English and glosses under CC BY-SA 4.0"
+      },
+      {
+        "chapter_number": 2,
+        "title": "Xoài lắc",
+        "authors": "Vietnamese Wikipedia contributors",
+        "url": "https://vi.wikipedia.org/w/index.php?title=Xoài_lắc&oldid=75691439",
+        "oldid": 75691439,
+        "revision_utc": "2026-11-03T13:26:16Z",
+        "tier_at_copy": "good",
+        "license": "CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "opening section only; citation markers, infobox, images and hatnotes left out; translated into English and glossed, the English and glosses under CC BY-SA 4.0"
+      },
+      {
+        "chapter_number": 3,
+        "title": "Nhà hát Lớn Hà Nội",
+        "authors": "Vietnamese Wikipedia contributors",
+        "url": "https://vi.wikipedia.org/w/index.php?title=Nhà_hát_Lớn_Hà_Nội&oldid=75852554",
+        "oldid": 75852554,
+        "revision_utc": "2026-12-01T07:35:20Z",
+        "tier_at_copy": "featured",
+        "license": "CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "opening section only; citation markers, infobox, images and hatnotes left out; translated into English and glossed, the English and glosses under CC BY-SA 4.0"
+      },
+      {
+        "chapter_number": 4,
+        "title": "Song lang (phim)",
+        "authors": "Vietnamese Wikipedia contributors",
+        "url": "https://vi.wikipedia.org/w/index.php?title=Song_lang_(phim)&oldid=74961932",
+        "oldid": 74961932,
+        "revision_utc": "2026-04-15T01:33:27Z",
+        "tier_at_copy": "featured",
+        "license": "CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "opening section only; citation markers, infobox, images and hatnotes left out; translated into English and glossed, the English and glosses under CC BY-SA 4.0"
+      },
+      {
+        "chapter_number": 5,
+        "title": "Bưu điện Hà Nội",
+        "authors": "Vietnamese Wikipedia contributors",
+        "url": "https://vi.wikipedia.org/w/index.php?title=Bưu_điện_Hà_Nội&oldid=75829032",
+        "oldid": 75829032,
+        "revision_utc": "2026-11-26T02:21:47Z",
+        "tier_at_copy": "good",
+        "license": "CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "opening section only; citation markers, infobox, images and hatnotes left out; translated into English and glossed, the English and glosses under CC BY-SA 4.0"
+      },
+      {
+        "chapter_number": 6,
+        "title": "Phố cổ Hội An",
+        "authors": "Vietnamese Wikipedia contributors",
+        "url": "https://vi.wikipedia.org/w/index.php?title=Phố_cổ_Hội_An&oldid=75863169",
+        "oldid": 75863169,
+        "revision_utc": "2026-12-04T02:24:51Z",
+        "tier_at_copy": "featured",
+        "license": "CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "opening section only; citation markers, infobox, images and hatnotes left out; translated into English and glossed, the English and glosses under CC BY-SA 4.0"
+      },
+      {
+        "chapter_number": 7,
+        "title": "Kiến trúc Đà Lạt",
+        "authors": "Vietnamese Wikipedia contributors",
+        "url": "https://vi.wikipedia.org/w/index.php?title=Kiến_trúc_Đà_Lạt&oldid=75775467",
+        "oldid": 75775467,
+        "revision_utc": "2026-11-21T18:45:10Z",
+        "tier_at_copy": "featured",
+        "license": "CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "opening section only; citation markers, infobox, images and hatnotes left out; translated into English and glossed, the English and glosses under CC BY-SA 4.0"
+      },
+      {
+        "chapter_number": 8,
+        "title": "Viện Viễn Đông Bác cổ",
+        "authors": "Vietnamese Wikipedia contributors",
+        "url": "https://vi.wikipedia.org/w/index.php?title=Viện_Viễn_Đông_Bác_cổ&oldid=75792808",
+        "oldid": 75792808,
+        "revision_utc": "2026-11-22T12:54:17Z",
+        "tier_at_copy": "featured",
+        "license": "CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "opening section only; citation markers, infobox, images and hatnotes left out; translated into English and glossed, the English and glosses under CC BY-SA 4.0"
+      },
+      {
+        "chapter_number": 9,
+        "title": "Đà Lạt",
+        "authors": "Vietnamese Wikipedia contributors",
+        "url": "https://vi.wikipedia.org/w/index.php?title=Đà_Lạt&oldid=75859401",
+        "oldid": 75859401,
+        "revision_utc": "2026-12-03T09:19:42Z",
+        "tier_at_copy": "featured",
+        "license": "CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "opening section only; citation markers, infobox, images and hatnotes left out; translated into English and glossed, the English and glosses under CC BY-SA 4.0"
+      },
+      {
+        "chapter_number": 10,
+        "title": "Hồ Dầu Tiếng",
+        "authors": "Vietnamese Wikipedia contributors",
+        "url": "https://vi.wikipedia.org/w/index.php?title=Hồ_Dầu_Tiếng&oldid=75853728",
+        "oldid": 75853728,
+        "revision_utc": "2026-12-01T15:03:23Z",
+        "tier_at_copy": "good",
+        "license": "CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "opening section only; citation markers, infobox, images and hatnotes left out; translated into English and glossed, the English and glosses under CC BY-SA 4.0"
+      },
+      {
+        "chapter_number": 11,
+        "title": "Opera Việt Nam",
+        "authors": "Vietnamese Wikipedia contributors",
+        "url": "https://vi.wikipedia.org/w/index.php?title=Opera_Việt_Nam&oldid=75576399",
+        "oldid": 75576399,
+        "revision_utc": "2026-09-22T02:35:45Z",
+        "tier_at_copy": "featured",
+        "license": "CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "opening section only; citation markers, infobox, images and hatnotes left out; translated into English and glossed, the English and glosses under CC BY-SA 4.0"
+      },
+      {
+        "chapter_number": 12,
+        "title": "Lịch sử Đà Lạt",
+        "authors": "Vietnamese Wikipedia contributors",
+        "url": "https://vi.wikipedia.org/w/index.php?title=Lịch_sử_Đà_Lạt&oldid=75842377",
+        "oldid": 75842377,
+        "revision_utc": "2026-11-29T11:09:57Z",
+        "tier_at_copy": "featured",
+        "license": "CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "opening section only; citation markers, infobox, images and hatnotes left out; translated into English and glossed, the English and glosses under CC BY-SA 4.0"
+      },
+      {
+        "chapter_number": 13,
+        "title": "Dòng máu anh hùng",
+        "authors": "Vietnamese Wikipedia contributors",
+        "url": "https://vi.wikipedia.org/w/index.php?title=Dòng_máu_anh_hùng&oldid=75868855",
+        "oldid": 75868855,
+        "revision_utc": "2026-12-06T04:36:52Z",
+        "tier_at_copy": "featured",
+        "license": "CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "opening section only; citation markers, infobox, images and hatnotes left out; translated into English and glossed, the English and glosses under CC BY-SA 4.0"
+      }
+    ],
+    "verified_against": {
+      "edition": "copy B: a second, separate copy of each pinned revision's rendered Vietnamese Wikipedia page (source/copy-b/)",
+      "url": "https://vi.wikipedia.org",
+      "scan_backed": false,
+      "word_level_agreement": 1.0,
+      "unmatched_runs_over_threshold": 0,
+      "note": "The network cannot download vi.wikipedia.org, so each article's pinned revision was copied twice off its rendered page and the copies pinned by sha256 (NOTES.md 2). The two copies agree exactly; both copyists read the same rendered revision, so the check rules out a copying slip, never a fault on the page itself."
+    }
+  },
+  "translation": {
+    "method": "machine translation",
+    "translated_by": "Claude Opus 5.5 (Anthropic), via Claude Code",
+    "translated_on": "2026-12-13 and 2026-12-15",
+    "translated_from": "the Vietnamese text in this repository, chunk by chunk, one English sentence per Vietnamese sentence",
+    "human_reviewed": false,
+    "note": "AI-generated translation. The Vietnamese source and the sentence alignment are machine-verified, but the accuracy of the English itself has not been checked by a human Vietnamese speaker. Treat it as a study aid, not as an authoritative or scholarly translation.",
+    "not_derived_from": "any published English translation; composed directly from the Vietnamese",
+    "register": "Plain encyclopedic English, sentence for sentence, for thirteen Wikipedia leads. Each article's own claims, praise and hedges are kept as the Vietnamese states them ('is said to be'), and nothing is explained, added or brought up to date: the wording of the 2025 administrative reform (Đà Lạt's wards, the city of Đồng Nai) is translated as written. Vietnamese names of people and places keep their diacritics; foreign names, titles and abbreviations stay as the article writes them (Harlay, École française d'Extrême-Orient, Bộ NN&PTNT), and film titles are left untranslated, Vietnamese or English, in quotation marks where the article quotes them. Buildings, institutions, bodies and awards are named in English from the meaning of the Vietnamese (the Hà Nội Opera House, the Far East Institute of Antiquities, the Golden Lotus award), with no Vietnamese name added alongside, while dishes and arts with no plain English word stay Vietnamese (bánh mì, chả lụa, cải lương). Centuries are English ordinals whatever numeral the article uses, dates are in US style, figures and metric units are kept with English number punctuation, money stays in the currency written (5 billion VND), and lists take the serial comma. Nicknames and quoted words keep their quotation marks, and the leads' trailing ellipses are kept."
+  },
+  "chapters": [
+    {
+      "number": 1,
+      "name": "Bánh mì Việt Nam",
+      "start_id": "wikipediavibest-0001"
+    },
+    {
+      "number": 2,
+      "name": "Xoài lắc",
+      "start_id": "wikipediavibest-0009"
+    },
+    {
+      "number": 3,
+      "name": "Nhà hát Lớn Hà Nội",
+      "start_id": "wikipediavibest-0011"
+    },
+    {
+      "number": 4,
+      "name": "Song lang (phim)",
+      "start_id": "wikipediavibest-0020"
+    },
+    {
+      "number": 5,
+      "name": "Bưu điện Hà Nội",
+      "start_id": "wikipediavibest-0030"
+    },
+    {
+      "number": 6,
+      "name": "Phố cổ Hội An",
+      "start_id": "wikipediavibest-0034"
+    },
+    {
+      "number": 7,
+      "name": "Kiến trúc Đà Lạt",
+      "start_id": "wikipediavibest-0056"
+    },
+    {
+      "number": 8,
+      "name": "Viện Viễn Đông Bác cổ",
+      "start_id": "wikipediavibest-0041"
+    },
+    {
+      "number": 9,
+      "name": "Đà Lạt",
+      "start_id": "wikipediavibest-0044"
+    },
+    {
+      "number": 10,
+      "name": "Hồ Dầu Tiếng",
+      "start_id": "wikipediavibest-0052"
+    },
+    {
+      "number": 11,
+      "name": "Opera Việt Nam",
+      "start_id": "wikipediavibest-0068"
+    },
+    {
+      "number": 12,
+      "name": "Lịch sử Đà Lạt",
+      "start_id": "wikipediavibest-0073"
+    },
+    {
+      "number": 13,
+      "name": "Dòng máu anh hùng",
+      "start_id": "wikipediavibest-0094"
+    }
+  ],
+  "records": [
+    {
+      "id": "wikipediavibest-0001",
+      "vi": "Bánh mì là một món ăn nhanh của Việt Nam với lớp vỏ là baguette giòn có ruột mềm, còn bên trong là phần nhân. Tùy theo văn hóa vùng miền hoặc sở thích cá nhân mà người ta có thể lựa chọn các loại nhân khác nhau. Tên của nhân cũng thường là tên gọi của loại bánh mì đó.",
+      "en": "Bánh mì is a Vietnamese fast food whose outer layer is a crisp baguette with a soft crumb, while inside is the filling. Depending on regional culture or personal taste, people may choose different kinds of filling. The name of the filling is also usually the name of that kind of bánh mì.",
+      "vi_sentences": [
+        "Bánh mì là một món ăn nhanh của Việt Nam với lớp vỏ là baguette giòn có ruột mềm, còn bên trong là phần nhân.",
+        "Tùy theo văn hóa vùng miền hoặc sở thích cá nhân mà người ta có thể lựa chọn các loại nhân khác nhau.",
+        "Tên của nhân cũng thường là tên gọi của loại bánh mì đó."
+      ],
+      "en_sentences": [
+        "Bánh mì is a Vietnamese fast food whose outer layer is a crisp baguette with a soft crumb, while inside is the filling.",
+        "Depending on regional culture or personal taste, people may choose different kinds of filling.",
+        "The name of the filling is also usually the name of that kind of bánh mì."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 1,
+      "chapter_name": "Bánh mì Việt Nam"
+    },
+    {
+      "id": "wikipediavibest-0002",
+      "vi": "Phiên bản phổ biến nhất của bánh mì là chứa chả lụa, thịt (hoặc thực phẩm chay) kèm theo một số nguyên liệu phụ khác như pa tê, bơ, rau, ớt, trứng và đồ chua. Bên cạnh đó, bánh còn có thể dùng chung với nhiều món ăn đa dạng, chẳng hạn như cá mòi, xíu mại hoặc thịt bò kho.",
+      "en": "The most popular version of bánh mì contains chả lụa, meat (or vegetarian food), together with a number of other secondary ingredients such as pâté, butter, vegetables, chili, eggs, and đồ chua. Besides this, the bread can also be eaten with many different dishes, such as sardines, xíu mại, or beef stew.",
+      "vi_sentences": [
+        "Phiên bản phổ biến nhất của bánh mì là chứa chả lụa, thịt (hoặc thực phẩm chay) kèm theo một số nguyên liệu phụ khác như pa tê, bơ, rau, ớt, trứng và đồ chua.",
+        "Bên cạnh đó, bánh còn có thể dùng chung với nhiều món ăn đa dạng, chẳng hạn như cá mòi, xíu mại hoặc thịt bò kho."
+      ],
+      "en_sentences": [
+        "The most popular version of bánh mì contains chả lụa, meat (or vegetarian food), together with a number of other secondary ingredients such as pâté, butter, vegetables, chili, eggs, and đồ chua.",
+        "Besides this, the bread can also be eaten with many different dishes, such as sardines, xíu mại, or beef stew."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 1,
+      "chapter_name": "Bánh mì Việt Nam"
+    },
+    {
+      "id": "wikipediavibest-0003",
+      "vi": "Bánh mì được xem như một loại thức ăn nhanh bình dân phổ biến và thường được ăn vào bữa sáng hoặc bất kỳ bữa phụ nào trong ngày. Do có giá thành phù hợp nên bánh mì đã trở thành món ăn rất được nhiều người ưa chuộng. Bánh mì Việt Nam đã trở thành một biểu tượng ẩm thực đường phố nổi tiếng thế giới, được nhiều du khách quốc tế yêu thích.",
+      "en": "Bánh mì is regarded as an everyday, widely popular kind of fast food and is usually eaten for breakfast or at any snack during the day. Because of its affordable price, bánh mì has become a dish that very many people favor. Vietnamese bánh mì has become a world-famous symbol of street food, loved by many international tourists.",
+      "vi_sentences": [
+        "Bánh mì được xem như một loại thức ăn nhanh bình dân phổ biến và thường được ăn vào bữa sáng hoặc bất kỳ bữa phụ nào trong ngày.",
+        "Do có giá thành phù hợp nên bánh mì đã trở thành món ăn rất được nhiều người ưa chuộng.",
+        "Bánh mì Việt Nam đã trở thành một biểu tượng ẩm thực đường phố nổi tiếng thế giới, được nhiều du khách quốc tế yêu thích."
+      ],
+      "en_sentences": [
+        "Bánh mì is regarded as an everyday, widely popular kind of fast food and is usually eaten for breakfast or at any snack during the day.",
+        "Because of its affordable price, bánh mì has become a dish that very many people favor.",
+        "Vietnamese bánh mì has become a world-famous symbol of street food, loved by many international tourists."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 1,
+      "chapter_name": "Bánh mì Việt Nam"
+    },
+    {
+      "id": "wikipediavibest-0004",
+      "vi": "Về lịch sử, bánh mì có nguồn gốc từ bánh baguette do người Pháp đưa vào miền Nam Việt Nam từ thế kỷ 19. Trong những thập kỷ tiếp theo, bánh mì dần lan rộng ra khắp Việt Nam, tuy nhiên phổ biến nhất vẫn là ở Sài Gòn.",
+      "en": "Historically, bánh mì originated from the baguette, which the French brought to southern Việt Nam in the 19th century. In the following decades, bánh mì gradually spread throughout Việt Nam, but it remained most popular in Sài Gòn.",
+      "vi_sentences": [
+        "Về lịch sử, bánh mì có nguồn gốc từ bánh baguette do người Pháp đưa vào miền Nam Việt Nam từ thế kỷ 19.",
+        "Trong những thập kỷ tiếp theo, bánh mì dần lan rộng ra khắp Việt Nam, tuy nhiên phổ biến nhất vẫn là ở Sài Gòn."
+      ],
+      "en_sentences": [
+        "Historically, bánh mì originated from the baguette, which the French brought to southern Việt Nam in the 19th century.",
+        "In the following decades, bánh mì gradually spread throughout Việt Nam, but it remained most popular in Sài Gòn."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        4
+      ],
+      "chapter_number": 1,
+      "chapter_name": "Bánh mì Việt Nam"
+    },
+    {
+      "id": "wikipediavibest-0005",
+      "vi": "Người Sài Gòn sau đó đã cải biên chiếc bánh baguette thành ổ bánh mì nhỏ và ngắn hơn, chỉ còn khoảng 20–40 cm, còn ruột bánh thì rỗng hơn để chứa được nhiều nhân, tương tự như món bánh mì kẹp ở phương Tây.",
+      "en": "The people of Sài Gòn later adapted the baguette into a smaller and shorter loaf of bánh mì, only about 20–40 cm long, with a hollower crumb to hold more filling, similar to the sandwich in the West.",
+      "vi_sentences": [
+        "Người Sài Gòn sau đó đã cải biên chiếc bánh baguette thành ổ bánh mì nhỏ và ngắn hơn, chỉ còn khoảng 20–40 cm, còn ruột bánh thì rỗng hơn để chứa được nhiều nhân, tương tự như món bánh mì kẹp ở phương Tây."
+      ],
+      "en_sentences": [
+        "The people of Sài Gòn later adapted the baguette into a smaller and shorter loaf of bánh mì, only about 20–40 cm long, with a hollower crumb to hold more filling, similar to the sandwich in the West."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        4
+      ],
+      "chapter_number": 1,
+      "chapter_name": "Bánh mì Việt Nam"
+    },
+    {
+      "id": "wikipediavibest-0006",
+      "vi": "Sau năm 1975, theo chân những cuộc di cư vượt biển của người Việt, bánh mì Việt Nam đã trở nên phổ biến ở nhiều quốc gia trên thế giới. Món ăn này gần như có mặt ở mọi đất nước có người Việt hải ngoại sinh sống vì nguyên liệu dễ tìm cũng như cách chế biến đơn giản, phù hợp với nền văn hóa địa phương.",
+      "en": "After 1975, following the migrations of the Vietnamese across the sea, Vietnamese bánh mì became popular in many countries around the world. The dish is found in almost every country where overseas Vietnamese live, because its ingredients are easy to find and its preparation is simple, suited to the local culture.",
+      "vi_sentences": [
+        "Sau năm 1975, theo chân những cuộc di cư vượt biển của người Việt, bánh mì Việt Nam đã trở nên phổ biến ở nhiều quốc gia trên thế giới.",
+        "Món ăn này gần như có mặt ở mọi đất nước có người Việt hải ngoại sinh sống vì nguyên liệu dễ tìm cũng như cách chế biến đơn giản, phù hợp với nền văn hóa địa phương."
+      ],
+      "en_sentences": [
+        "After 1975, following the migrations of the Vietnamese across the sea, Vietnamese bánh mì became popular in many countries around the world.",
+        "The dish is found in almost every country where overseas Vietnamese live, because its ingredients are easy to find and its preparation is simple, suited to the local culture."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        5
+      ],
+      "chapter_number": 1,
+      "chapter_name": "Bánh mì Việt Nam"
+    },
+    {
+      "id": "wikipediavibest-0007",
+      "vi": "Trong cách gọi thông thường, người Mỹ Anh hóa từ \"bánh mì\" thành banh mi thay vì gọi là Vietnamese sandwich như những món ăn tương tự. Nhiều nhà phê bình lẫn giới mộ điệu, chẳng hạn như tờ The Guardian, đã đưa món bánh vào danh sách những loại bánh mì kẹp xuất sắc nhất toàn cầu.",
+      "en": "In common usage, Americans anglicized the word “bánh mì” into banh mi instead of calling it Vietnamese sandwich, as with similar foods. Many critics and connoisseurs, such as the newspaper The Guardian, have put the bread on lists of the best sandwiches in the world.",
+      "vi_sentences": [
+        "Trong cách gọi thông thường, người Mỹ Anh hóa từ \"bánh mì\" thành banh mi thay vì gọi là Vietnamese sandwich như những món ăn tương tự.",
+        "Nhiều nhà phê bình lẫn giới mộ điệu, chẳng hạn như tờ The Guardian, đã đưa món bánh vào danh sách những loại bánh mì kẹp xuất sắc nhất toàn cầu."
+      ],
+      "en_sentences": [
+        "In common usage, Americans anglicized the word “bánh mì” into banh mi instead of calling it Vietnamese sandwich, as with similar foods.",
+        "Many critics and connoisseurs, such as the newspaper The Guardian, have put the bread on lists of the best sandwiches in the world."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        6
+      ],
+      "chapter_number": 1,
+      "chapter_name": "Bánh mì Việt Nam"
+    },
+    {
+      "id": "wikipediavibest-0008",
+      "vi": "Bên cạnh đó, bánh mì Việt Nam còn là chủ đề chính của một số lễ hội, hội thảo cũng như trong các tác phẩm nghệ thuật. Ngoài ra, đây cũng là một trong những món ăn làm dấy lên tranh cãi về vấn đề an toàn thực phẩm ở Việt Nam cũng như một vài khu vực khác trên thế giới.",
+      "en": "In addition, Vietnamese bánh mì is also the main subject of a number of festivals and workshops, as well as of works of art. It is also one of the foods that have stirred controversy over food safety in Việt Nam as well as in some other regions of the world.",
+      "vi_sentences": [
+        "Bên cạnh đó, bánh mì Việt Nam còn là chủ đề chính của một số lễ hội, hội thảo cũng như trong các tác phẩm nghệ thuật.",
+        "Ngoài ra, đây cũng là một trong những món ăn làm dấy lên tranh cãi về vấn đề an toàn thực phẩm ở Việt Nam cũng như một vài khu vực khác trên thế giới."
+      ],
+      "en_sentences": [
+        "In addition, Vietnamese bánh mì is also the main subject of a number of festivals and workshops, as well as of works of art.",
+        "It is also one of the foods that have stirred controversy over food safety in Việt Nam as well as in some other regions of the world."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        6
+      ],
+      "chapter_number": 1,
+      "chapter_name": "Bánh mì Việt Nam"
+    },
+    {
+      "id": "wikipediavibest-0009",
+      "vi": "Xoài lắc là một món ăn đường phố của Việt Nam. Đây là món ăn yêu thích được tìm mua nhiều kể từ năm 2016. Ngoài ra, từ khóa \"xoài lắc\" cũng nằm trong nhóm từ khoá nổi lên vào năm 2016.",
+      "en": "Xoài lắc is a Vietnamese street food. It is a favorite dish that many people have sought out and bought since 2016. In addition, the keyword “xoài lắc” was also among the group of keywords that rose to prominence in 2016.",
+      "vi_sentences": [
+        "Xoài lắc là một món ăn đường phố của Việt Nam.",
+        "Đây là món ăn yêu thích được tìm mua nhiều kể từ năm 2016.",
+        "Ngoài ra, từ khóa \"xoài lắc\" cũng nằm trong nhóm từ khoá nổi lên vào năm 2016."
+      ],
+      "en_sentences": [
+        "Xoài lắc is a Vietnamese street food.",
+        "It is a favorite dish that many people have sought out and bought since 2016.",
+        "In addition, the keyword “xoài lắc” was also among the group of keywords that rose to prominence in 2016."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 2,
+      "chapter_name": "Xoài lắc"
+    },
+    {
+      "id": "wikipediavibest-0010",
+      "vi": "Món xoài lắc nhìn chung không khác các món xoài chấm hay tẩm gia vị trước đó, nhưng nét đặc trưng của việc cắt xoài, ướp và lắc đều gia vị trong ly đã tạo ra một trào lưu trong việc tìm mua món ăn này. Đến nay, đây vẫn là món ăn đường phố phổ biến được ưa chuộng.",
+      "en": "Xoài lắc is on the whole no different from earlier dishes of mango dipped in or coated with seasoning, but its distinctive feature of cutting the mango, marinating it, and shaking it evenly with seasoning in a cup created a trend of seeking out and buying the dish. To this day, it remains a popular and well-liked street food.",
+      "vi_sentences": [
+        "Món xoài lắc nhìn chung không khác các món xoài chấm hay tẩm gia vị trước đó, nhưng nét đặc trưng của việc cắt xoài, ướp và lắc đều gia vị trong ly đã tạo ra một trào lưu trong việc tìm mua món ăn này.",
+        "Đến nay, đây vẫn là món ăn đường phố phổ biến được ưa chuộng."
+      ],
+      "en_sentences": [
+        "Xoài lắc is on the whole no different from earlier dishes of mango dipped in or coated with seasoning, but its distinctive feature of cutting the mango, marinating it, and shaking it evenly with seasoning in a cup created a trend of seeking out and buying the dish.",
+        "To this day, it remains a popular and well-liked street food."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 2,
+      "chapter_name": "Xoài lắc"
+    },
+    {
+      "id": "wikipediavibest-0011",
+      "vi": "Nhà hát Lớn Hà Nội là một công trình kiến trúc tại thành phố Hà Nội, Việt Nam, phục vụ biểu diễn nghệ thuật. Nhà hát tọa lạc trên quảng trường Cách mạng tháng Tám, vị trí ở số 1A phố Tràng Tiền, phường Cửa Nam, thành phố Hà Nội, không xa hồ Hoàn Kiếm và Bảo tàng Lịch sử Việt Nam, cạnh khách sạn Hilton Hanoi Opera, nhìn ra các vườn hoa Nhà hát Lớn và vườn hoa 19-8.",
+      "en": "The Hà Nội Opera House is an architectural work in the city of Hà Nội, Việt Nam, serving the performing arts. The opera house stands on August Revolution Square, at No. 1A Tràng Tiền Street, Cửa Nam ward, Hà Nội city, not far from Hoàn Kiếm Lake and the Việt Nam Museum of History, next to the Hilton Hanoi Opera hotel, overlooking the Opera House garden and the 19-8 garden.",
+      "vi_sentences": [
+        "Nhà hát Lớn Hà Nội là một công trình kiến trúc tại thành phố Hà Nội, Việt Nam, phục vụ biểu diễn nghệ thuật.",
+        "Nhà hát tọa lạc trên quảng trường Cách mạng tháng Tám, vị trí ở số 1A phố Tràng Tiền, phường Cửa Nam, thành phố Hà Nội, không xa hồ Hoàn Kiếm và Bảo tàng Lịch sử Việt Nam, cạnh khách sạn Hilton Hanoi Opera, nhìn ra các vườn hoa Nhà hát Lớn và vườn hoa 19-8."
+      ],
+      "en_sentences": [
+        "The Hà Nội Opera House is an architectural work in the city of Hà Nội, Việt Nam, serving the performing arts.",
+        "The opera house stands on August Revolution Square, at No. 1A Tràng Tiền Street, Cửa Nam ward, Hà Nội city, not far from Hoàn Kiếm Lake and the Việt Nam Museum of History, next to the Hilton Hanoi Opera hotel, overlooking the Opera House garden and the 19-8 garden."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 3,
+      "chapter_name": "Nhà hát Lớn Hà Nội"
+    },
+    {
+      "id": "wikipediavibest-0012",
+      "vi": "Công trình được người Pháp khởi công xây dựng năm 1901 và hoàn thành năm 1911, theo mẫu Nhà hát Opéra Garnier ở Paris nhưng mang tầm vóc nhỏ hơn và sử dụng các vật liệu phù hợp với điều kiện khí hậu địa phương.",
+      "en": "Construction of the building was begun by the French in 1901 and completed in 1911, on the model of the Opéra Garnier in Paris but on a smaller scale and using materials suited to local climatic conditions.",
+      "vi_sentences": [
+        "Công trình được người Pháp khởi công xây dựng năm 1901 và hoàn thành năm 1911, theo mẫu Nhà hát Opéra Garnier ở Paris nhưng mang tầm vóc nhỏ hơn và sử dụng các vật liệu phù hợp với điều kiện khí hậu địa phương."
+      ],
+      "en_sentences": [
+        "Construction of the building was begun by the French in 1901 and completed in 1911, on the model of the Opéra Garnier in Paris but on a smaller scale and using materials suited to local climatic conditions."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 3,
+      "chapter_name": "Nhà hát Lớn Hà Nội"
+    },
+    {
+      "id": "wikipediavibest-0013",
+      "vi": "Tác phẩm của hai kiến trúc sư Harlay và Broyer mang nhiều màu sắc, đường nét kiến trúc của các nhà hát ở miền Nam nước Pháp, có cách tổ chức mặt bằng, không gian biểu diễn, cầu thang, lối vào sảnh... giống với các nhà hát ở châu Âu đầu thế kỷ 20.",
+      "en": "The work of the two architects Harlay and Broyer carries much of the color and many of the architectural lines of the theaters of southern France, and its arrangement of floor plan, performance space, staircases, lobby entrance... resembles that of European theaters of the early 20th century.",
+      "vi_sentences": [
+        "Tác phẩm của hai kiến trúc sư Harlay và Broyer mang nhiều màu sắc, đường nét kiến trúc của các nhà hát ở miền Nam nước Pháp, có cách tổ chức mặt bằng, không gian biểu diễn, cầu thang, lối vào sảnh... giống với các nhà hát ở châu Âu đầu thế kỷ 20."
+      ],
+      "en_sentences": [
+        "The work of the two architects Harlay and Broyer carries much of the color and many of the architectural lines of the theaters of southern France, and its arrangement of floor plan, performance space, staircases, lobby entrance... resembles that of European theaters of the early 20th century."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 3,
+      "chapter_name": "Nhà hát Lớn Hà Nội"
+    },
+    {
+      "id": "wikipediavibest-0014",
+      "vi": "Mặc dù là một công trình kiến trúc mang tính chiết trung, được pha trộn nhiều phong cách, nhưng Nhà hát Lớn Hà Nội vẫn mang đậm dáng vẻ Tân cổ điển Pháp, đặc biệt ở kết cấu kiến trúc, kiểu mái hai mảng lợp ngói đá đen cùng các họa tiết trang trí bên trong.",
+      "en": "Although it is an eclectic architectural work blending many styles, the Hà Nội Opera House still strongly bears the look of French Neoclassicism, especially in its architectural structure, its two-pitched roof covered with black slate tiles, and its interior decorative motifs.",
+      "vi_sentences": [
+        "Mặc dù là một công trình kiến trúc mang tính chiết trung, được pha trộn nhiều phong cách, nhưng Nhà hát Lớn Hà Nội vẫn mang đậm dáng vẻ Tân cổ điển Pháp, đặc biệt ở kết cấu kiến trúc, kiểu mái hai mảng lợp ngói đá đen cùng các họa tiết trang trí bên trong."
+      ],
+      "en_sentences": [
+        "Although it is an eclectic architectural work blending many styles, the Hà Nội Opera House still strongly bears the look of French Neoclassicism, especially in its architectural structure, its two-pitched roof covered with black slate tiles, and its interior decorative motifs."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 3,
+      "chapter_name": "Nhà hát Lớn Hà Nội"
+    },
+    {
+      "id": "wikipediavibest-0015",
+      "vi": "Ra đời muộn hơn các nhà hát ở Thành phố Hồ Chí Minh và Hải Phòng, nhưng Nhà hát Lớn Hà Nội có kiến trúc hoàn chỉnh nhất và trở thành hình ảnh quen thuộc và đặc trưng của thành phố Hà Nội.",
+      "en": "Although it came into being later than the theaters in Hồ Chí Minh City and Hải Phòng, the Hà Nội Opera House has the most complete architecture and has become a familiar and characteristic image of the city of Hà Nội.",
+      "vi_sentences": [
+        "Ra đời muộn hơn các nhà hát ở Thành phố Hồ Chí Minh và Hải Phòng, nhưng Nhà hát Lớn Hà Nội có kiến trúc hoàn chỉnh nhất và trở thành hình ảnh quen thuộc và đặc trưng của thành phố Hà Nội."
+      ],
+      "en_sentences": [
+        "Although it came into being later than the theaters in Hồ Chí Minh City and Hải Phòng, the Hà Nội Opera House has the most complete architecture and has become a familiar and characteristic image of the city of Hà Nội."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 3,
+      "chapter_name": "Nhà hát Lớn Hà Nội"
+    },
+    {
+      "id": "wikipediavibest-0016",
+      "vi": "Ngay từ khi hoàn thành, Nhà hát Lớn đã giữ vai trò một trong những trung tâm văn hóa quan trọng của thủ đô, nơi diễn ra thường xuyên các hoạt động văn hóa, biểu diễn nghệ thuật. Nhà hát Lớn là nơi khai sinh và tôn vinh kịch nghệ cùng sân khấu Việt Nam, cũng như các loại hình nghệ thuật giao hưởng, hợp xướng, nhạc kịch, vũ kịch.",
+      "en": "From the moment it was completed, the Opera House has served as one of the capital’s important cultural centers, a place where cultural activities and artistic performances regularly take place. The Opera House is the place that gave birth to and honored the drama and theater of Việt Nam, as well as the art forms of symphony, choral singing, opera, and ballet.",
+      "vi_sentences": [
+        "Ngay từ khi hoàn thành, Nhà hát Lớn đã giữ vai trò một trong những trung tâm văn hóa quan trọng của thủ đô, nơi diễn ra thường xuyên các hoạt động văn hóa, biểu diễn nghệ thuật.",
+        "Nhà hát Lớn là nơi khai sinh và tôn vinh kịch nghệ cùng sân khấu Việt Nam, cũng như các loại hình nghệ thuật giao hưởng, hợp xướng, nhạc kịch, vũ kịch."
+      ],
+      "en_sentences": [
+        "From the moment it was completed, the Opera House has served as one of the capital’s important cultural centers, a place where cultural activities and artistic performances regularly take place.",
+        "The Opera House is the place that gave birth to and honored the drama and theater of Việt Nam, as well as the art forms of symphony, choral singing, opera, and ballet."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 3,
+      "chapter_name": "Nhà hát Lớn Hà Nội"
+    },
+    {
+      "id": "wikipediavibest-0017",
+      "vi": "Không chỉ vậy, nhà hát còn là một địa điểm mang đậm những dấu ấn lịch sử, từng là nơi Quốc hội đầu tiên của nước Việt Nam độc lập nhóm họp và thông qua Hiến pháp năm 1946, bản Hiến pháp đầu tiên của Việt Nam cũng như danh sách chính phủ Liên hiệp Kháng chiến Việt Nam Dân chủ Cộng hòa (Hồ Chí Minh đứng đầu); Toàn quốc Kháng chiến Ủy viên Hội (Võ Nguyên Giáp làm chủ tịch); Quốc gia Cố vấn đoàn (Vĩnh Thụy làm đoàn trưởng).",
+      "en": "More than that, the opera house is also a site deeply marked by history. It was where the first National Assembly of independent Việt Nam met and approved the 1946 Constitution, the first constitution of Việt Nam, as well as the list of the Coalition Resistance Government of the Democratic Republic of Việt Nam (headed by Hồ Chí Minh); the Nationwide Resistance Committee (with Võ Nguyên Giáp as chair); and the National Advisory Group (with Vĩnh Thụy as its head).",
+      "vi_sentences": [
+        "Không chỉ vậy, nhà hát còn là một địa điểm mang đậm những dấu ấn lịch sử, từng là nơi Quốc hội đầu tiên của nước Việt Nam độc lập nhóm họp và thông qua Hiến pháp năm 1946, bản Hiến pháp đầu tiên của Việt Nam cũng như danh sách chính phủ Liên hiệp Kháng chiến Việt Nam Dân chủ Cộng hòa (Hồ Chí Minh đứng đầu); Toàn quốc Kháng chiến Ủy viên Hội (Võ Nguyên Giáp làm chủ tịch); Quốc gia Cố vấn đoàn (Vĩnh Thụy làm đoàn trưởng)."
+      ],
+      "en_sentences": [
+        "More than that, the opera house is also a site deeply marked by history. It was where the first National Assembly of independent Việt Nam met and approved the 1946 Constitution, the first constitution of Việt Nam, as well as the list of the Coalition Resistance Government of the Democratic Republic of Việt Nam (headed by Hồ Chí Minh); the Nationwide Resistance Committee (with Võ Nguyên Giáp as chair); and the National Advisory Group (with Vĩnh Thụy as its head)."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 3,
+      "chapter_name": "Nhà hát Lớn Hà Nội"
+    },
+    {
+      "id": "wikipediavibest-0018",
+      "vi": "Sau một thời gian dài bị xuống cấp, công trình lấy lại được vẻ đẹp xưa cũ sau đợt trùng tu từ năm 1995 đến năm 1997, chuẩn bị cho Hội nghị thượng đỉnh của Cộng đồng Pháp ngữ. Ngày nay, Nhà hát Lớn là một trong những địa điểm biểu diễn quan trọng bậc nhất ở Hà Nội, được những người làm nghệ thuật coi như một \"ngôi đền\" dành cho nghệ thuật cổ điển.",
+      "en": "After a long period of deterioration, the building regained its former beauty after the restoration of 1995 to 1997, in preparation for the Summit of the Francophone Community. Today, the Opera House is one of the foremost performance venues in Hà Nội, regarded by people in the arts as a “temple” dedicated to classical art.",
+      "vi_sentences": [
+        "Sau một thời gian dài bị xuống cấp, công trình lấy lại được vẻ đẹp xưa cũ sau đợt trùng tu từ năm 1995 đến năm 1997, chuẩn bị cho Hội nghị thượng đỉnh của Cộng đồng Pháp ngữ.",
+        "Ngày nay, Nhà hát Lớn là một trong những địa điểm biểu diễn quan trọng bậc nhất ở Hà Nội, được những người làm nghệ thuật coi như một \"ngôi đền\" dành cho nghệ thuật cổ điển."
+      ],
+      "en_sentences": [
+        "After a long period of deterioration, the building regained its former beauty after the restoration of 1995 to 1997, in preparation for the Summit of the Francophone Community.",
+        "Today, the Opera House is one of the foremost performance venues in Hà Nội, regarded by people in the arts as a “temple” dedicated to classical art."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 3,
+      "chapter_name": "Nhà hát Lớn Hà Nội"
+    },
+    {
+      "id": "wikipediavibest-0019",
+      "vi": "Cũng như nhiều công trình kiến trúc và cả những loại hình văn hóa phi vật thể khác, Nhà hát Lớn Hà Nội trở thành minh chứng cho một giai đoạn lịch sử của thành phố, thời kỳ mà các nền văn hóa giao thoa lẫn nhau.",
+      "en": "Like many other architectural works, and even other forms of intangible culture, the Hà Nội Opera House has become a testament to a period in the city’s history, a time when cultures intermingled with one another.",
+      "vi_sentences": [
+        "Cũng như nhiều công trình kiến trúc và cả những loại hình văn hóa phi vật thể khác, Nhà hát Lớn Hà Nội trở thành minh chứng cho một giai đoạn lịch sử của thành phố, thời kỳ mà các nền văn hóa giao thoa lẫn nhau."
+      ],
+      "en_sentences": [
+        "Like many other architectural works, and even other forms of intangible culture, the Hà Nội Opera House has become a testament to a period in the city’s history, a time when cultures intermingled with one another."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 3,
+      "chapter_name": "Nhà hát Lớn Hà Nội"
+    },
+    {
+      "id": "wikipediavibest-0020",
+      "vi": "Song lang là một bộ phim điện ảnh chính kịch âm nhạc của Việt Nam năm 2018 do Leon Lê đạo diễn kiêm dựng phim, đồng thời cũng là tác phẩm điện ảnh đầu tay của anh. Bộ phim do Ngô Thanh Vân và Irene Trịnh đảm nhiệm vai trò sản xuất, dựa trên phần kịch bản do Leon Lê và Nguyễn Thị Minh Ngọc chấp bút.",
+      "en": "Song lang is a 2018 Vietnamese musical drama feature film directed and edited by Leon Lê, and also his debut film work. The film was produced by Ngô Thanh Vân and Irene Trịnh, based on a screenplay written by Leon Lê and Nguyễn Thị Minh Ngọc.",
+      "vi_sentences": [
+        "Song lang là một bộ phim điện ảnh chính kịch âm nhạc của Việt Nam năm 2018 do Leon Lê đạo diễn kiêm dựng phim, đồng thời cũng là tác phẩm điện ảnh đầu tay của anh.",
+        "Bộ phim do Ngô Thanh Vân và Irene Trịnh đảm nhiệm vai trò sản xuất, dựa trên phần kịch bản do Leon Lê và Nguyễn Thị Minh Ngọc chấp bút."
+      ],
+      "en_sentences": [
+        "Song lang is a 2018 Vietnamese musical drama feature film directed and edited by Leon Lê, and also his debut film work.",
+        "The film was produced by Ngô Thanh Vân and Irene Trịnh, based on a screenplay written by Leon Lê and Nguyễn Thị Minh Ngọc."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 4,
+      "chapter_name": "Song lang (phim)"
+    },
+    {
+      "id": "wikipediavibest-0021",
+      "vi": "Phim được The Creatv Company cùng Studio68 chịu trách nhiệm sản xuất và Lotte Entertainment giữ vai trò phân phối, với sự tham gia diễn xuất của Isaac, Liên Bỉnh Phát, Minh Phượng, Tú Quyên, Kiều Trinh và Thanh Tú. Lấy bối cảnh tại Thành phố Hồ Chí Minh những năm 1980, nội dung phim xoay quanh mối quan hệ giữa Linh Phụng, kép hát chính của đoàn cải lương Thiên Lý, và Dũng, một tay chuyên đòi nợ thuê có xuất thân từ gia đình cải lương.",
+      "en": "The film was produced by The Creatv Company together with Studio68 and distributed by Lotte Entertainment, with a cast including Isaac, Liên Bỉnh Phát, Minh Phượng, Tú Quyên, Kiều Trinh, and Thanh Tú. Set in Hồ Chí Minh City in the 1980s, the film centers on the relationship between Linh Phụng, the leading man of the Thiên Lý cải lương troupe, and Dũng, a hired debt collector who comes from a cải lương family.",
+      "vi_sentences": [
+        "Phim được The Creatv Company cùng Studio68 chịu trách nhiệm sản xuất và Lotte Entertainment giữ vai trò phân phối, với sự tham gia diễn xuất của Isaac, Liên Bỉnh Phát, Minh Phượng, Tú Quyên, Kiều Trinh và Thanh Tú.",
+        "Lấy bối cảnh tại Thành phố Hồ Chí Minh những năm 1980, nội dung phim xoay quanh mối quan hệ giữa Linh Phụng, kép hát chính của đoàn cải lương Thiên Lý, và Dũng, một tay chuyên đòi nợ thuê có xuất thân từ gia đình cải lương."
+      ],
+      "en_sentences": [
+        "The film was produced by The Creatv Company together with Studio68 and distributed by Lotte Entertainment, with a cast including Isaac, Liên Bỉnh Phát, Minh Phượng, Tú Quyên, Kiều Trinh, and Thanh Tú.",
+        "Set in Hồ Chí Minh City in the 1980s, the film centers on the relationship between Linh Phụng, the leading man of the Thiên Lý cải lương troupe, and Dũng, a hired debt collector who comes from a cải lương family."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 4,
+      "chapter_name": "Song lang (phim)"
+    },
+    {
+      "id": "wikipediavibest-0022",
+      "vi": "Xuyên suốt bộ phim, nghệ thuật cải lương được làm nổi bật và giữ vai trò dẫn dắt toàn bộ mạch truyện; bản thân tựa đề của phim cũng được đặt theo tên một loại nhạc cụ có vai trò giữ nhịp trong cải lương.",
+      "en": "Throughout the film, the art of cải lương is brought to the fore and drives the whole course of the story; the film’s title itself is also named after a musical instrument whose role is to keep time in cải lương.",
+      "vi_sentences": [
+        "Xuyên suốt bộ phim, nghệ thuật cải lương được làm nổi bật và giữ vai trò dẫn dắt toàn bộ mạch truyện; bản thân tựa đề của phim cũng được đặt theo tên một loại nhạc cụ có vai trò giữ nhịp trong cải lương."
+      ],
+      "en_sentences": [
+        "Throughout the film, the art of cải lương is brought to the fore and drives the whole course of the story; the film’s title itself is also named after a musical instrument whose role is to keep time in cải lương."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 4,
+      "chapter_name": "Song lang (phim)"
+    },
+    {
+      "id": "wikipediavibest-0023",
+      "vi": "Kịch bản của Song lang được Leon Lê thai nghén từ năm 2012, tuy nhiên do ý tưởng ban đầu không khả thi nên sau vài năm anh đã tìm tới nhà văn Nguyễn Thị Minh Ngọc để viết lại một kịch bản phù hợp hơn.",
+      "en": "Leon Lê had been developing the screenplay of Song lang since 2012, but because the original idea was not feasible, after a few years he turned to the writer Nguyễn Thị Minh Ngọc to rewrite it as a more suitable screenplay.",
+      "vi_sentences": [
+        "Kịch bản của Song lang được Leon Lê thai nghén từ năm 2012, tuy nhiên do ý tưởng ban đầu không khả thi nên sau vài năm anh đã tìm tới nhà văn Nguyễn Thị Minh Ngọc để viết lại một kịch bản phù hợp hơn."
+      ],
+      "en_sentences": [
+        "Leon Lê had been developing the screenplay of Song lang since 2012, but because the original idea was not feasible, after a few years he turned to the writer Nguyễn Thị Minh Ngọc to rewrite it as a more suitable screenplay."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 4,
+      "chapter_name": "Song lang (phim)"
+    },
+    {
+      "id": "wikipediavibest-0024",
+      "vi": "Leon Lê mất một năm để tìm nhà đầu tư cho dự án nhưng đều bị từ chối; Ngô Thanh Vân là nhà sản xuất cuối cùng mà anh gửi kịch bản và cô đã đồng ý sản xuất tác phẩm chỉ sau hai ngày đọc bản thảo. Phim bắt đầu khai máy từ tháng 10 năm 2017.",
+      "en": "Leon Lê spent a year looking for investors for the project but was turned down every time; Ngô Thanh Vân was the last producer to whom he sent the screenplay, and she agreed to produce the work after only two days of reading the draft. Filming began in October 2017.",
+      "vi_sentences": [
+        "Leon Lê mất một năm để tìm nhà đầu tư cho dự án nhưng đều bị từ chối; Ngô Thanh Vân là nhà sản xuất cuối cùng mà anh gửi kịch bản và cô đã đồng ý sản xuất tác phẩm chỉ sau hai ngày đọc bản thảo.",
+        "Phim bắt đầu khai máy từ tháng 10 năm 2017."
+      ],
+      "en_sentences": [
+        "Leon Lê spent a year looking for investors for the project but was turned down every time; Ngô Thanh Vân was the last producer to whom he sent the screenplay, and she agreed to produce the work after only two days of reading the draft.",
+        "Filming began in October 2017."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 4,
+      "chapter_name": "Song lang (phim)"
+    },
+    {
+      "id": "wikipediavibest-0025",
+      "vi": "Quá trình ghi hình diễn ra trong 32 ngày không liên tục, với các cảnh quay chủ yếu được thực hiện tại quận 5, Thành phố Hồ Chí Minh. Leon Lê cùng soạn giả Hoàng Song Việt đã viết mới hoàn toàn phần ca từ của các phân đoạn cải lương trong tác phẩm; phần tân nhạc và cổ nhạc cũng được đầu tư và hòa âm với các nhạc cụ của một đoàn hát những năm 1980.",
+      "en": "Shooting took place over 32 non-consecutive days, with the scenes filmed mainly in District 5, Hồ Chí Minh City. Leon Lê and the librettist Hoàng Song Việt wrote entirely new lyrics for the cải lương segments of the work; the modern music and the traditional music also received investment and were arranged with the instruments of a 1980s performing troupe.",
+      "vi_sentences": [
+        "Quá trình ghi hình diễn ra trong 32 ngày không liên tục, với các cảnh quay chủ yếu được thực hiện tại quận 5, Thành phố Hồ Chí Minh.",
+        "Leon Lê cùng soạn giả Hoàng Song Việt đã viết mới hoàn toàn phần ca từ của các phân đoạn cải lương trong tác phẩm; phần tân nhạc và cổ nhạc cũng được đầu tư và hòa âm với các nhạc cụ của một đoàn hát những năm 1980."
+      ],
+      "en_sentences": [
+        "Shooting took place over 32 non-consecutive days, with the scenes filmed mainly in District 5, Hồ Chí Minh City.",
+        "Leon Lê and the librettist Hoàng Song Việt wrote entirely new lyrics for the cải lương segments of the work; the modern music and the traditional music also received investment and were arranged with the instruments of a 1980s performing troupe."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 4,
+      "chapter_name": "Song lang (phim)"
+    },
+    {
+      "id": "wikipediavibest-0026",
+      "vi": "Song lang có buổi họp báo công chiếu ra mắt tại rạp Lotte Cinema Nam Sài Gòn ở Thành phố Hồ Chí Minh vào ngày 16 tháng 8 năm 2018 và chính thức khởi chiếu thương mại tại các rạp chiếu phim của Việt Nam từ ngày 17 tháng 8 năm 2018 dưới định dạng 2D.",
+      "en": "Song lang held its premiere press screening at the Lotte Cinema Nam Sài Gòn theater in Hồ Chí Minh City on August 16, 2018, and was officially released commercially in cinemas across Việt Nam from August 17, 2018, in 2D format.",
+      "vi_sentences": [
+        "Song lang có buổi họp báo công chiếu ra mắt tại rạp Lotte Cinema Nam Sài Gòn ở Thành phố Hồ Chí Minh vào ngày 16 tháng 8 năm 2018 và chính thức khởi chiếu thương mại tại các rạp chiếu phim của Việt Nam từ ngày 17 tháng 8 năm 2018 dưới định dạng 2D."
+      ],
+      "en_sentences": [
+        "Song lang held its premiere press screening at the Lotte Cinema Nam Sài Gòn theater in Hồ Chí Minh City on August 16, 2018, and was officially released commercially in cinemas across Việt Nam from August 17, 2018, in 2D format."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 4,
+      "chapter_name": "Song lang (phim)"
+    },
+    {
+      "id": "wikipediavibest-0027",
+      "vi": "Sau khi ra mắt, tác phẩm đã nhận được nhiều lời tán dương từ khán giả và giới chuyên môn nhưng lại không đạt thành công lớn về mặt thương mại, khi chỉ thu về chưa đến 5 tỷ VND so với kinh phí sản xuất lên tới 20 tỷ VND.",
+      "en": "After its release, the work received much praise from audiences and critics but did not achieve great commercial success, grossing less than 5 billion VND against a production budget of as much as 20 billion VND.",
+      "vi_sentences": [
+        "Sau khi ra mắt, tác phẩm đã nhận được nhiều lời tán dương từ khán giả và giới chuyên môn nhưng lại không đạt thành công lớn về mặt thương mại, khi chỉ thu về chưa đến 5 tỷ VND so với kinh phí sản xuất lên tới 20 tỷ VND."
+      ],
+      "en_sentences": [
+        "After its release, the work received much praise from audiences and critics but did not achieve great commercial success, grossing less than 5 billion VND against a production budget of as much as 20 billion VND."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 4,
+      "chapter_name": "Song lang (phim)"
+    },
+    {
+      "id": "wikipediavibest-0028",
+      "vi": "Song lang đã chiến thắng nhiều giải thưởng điện ảnh quan trọng của Việt Nam, bao gồm giải Bông sen vàng cho phim truyện điện ảnh tại Liên hoan phim Việt Nam lần thứ 21 và giải Cánh diều bạc cho phim truyện điện ảnh tại Giải Cánh diều 2018.",
+      "en": "Song lang has won many major Vietnamese film awards, including the Golden Lotus award for feature film at the 21st Việt Nam Film Festival and the Silver Kite award for feature film at the 2018 Kite Awards.",
+      "vi_sentences": [
+        "Song lang đã chiến thắng nhiều giải thưởng điện ảnh quan trọng của Việt Nam, bao gồm giải Bông sen vàng cho phim truyện điện ảnh tại Liên hoan phim Việt Nam lần thứ 21 và giải Cánh diều bạc cho phim truyện điện ảnh tại Giải Cánh diều 2018."
+      ],
+      "en_sentences": [
+        "Song lang has won many major Vietnamese film awards, including the Golden Lotus award for feature film at the 21st Việt Nam Film Festival and the Silver Kite award for feature film at the 2018 Kite Awards."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 4,
+      "chapter_name": "Song lang (phim)"
+    },
+    {
+      "id": "wikipediavibest-0029",
+      "vi": "Từ cuối năm 2018, phim đã được gửi đi tham dự và công chiếu tại nhiều liên hoan phim quốc tế, trong đó có Liên hoan phim quốc tế Tokyo và Liên hoan phim quốc tế Bắc Kinh, thu về hơn 30 giải thưởng tại các sự kiện điện ảnh này, đồng thời được cho là phim điện ảnh Việt Nam đoạt nhiều giải thưởng quốc tế nhất từ trước tới nay. Song lang ngoài ra cũng được khởi chiếu thương mại tại thị trường Nhật Bản và Hoa Kỳ.",
+      "en": "Since late 2018, the film has been sent to compete and be screened at many international film festivals, including the Tokyo International Film Festival and the Beijing International Film Festival, winning more than 30 awards at these film events, and it is said to be the feature film from Việt Nam that has won the most international awards to date. Song lang has also been released commercially in the Japanese and United States markets.",
+      "vi_sentences": [
+        "Từ cuối năm 2018, phim đã được gửi đi tham dự và công chiếu tại nhiều liên hoan phim quốc tế, trong đó có Liên hoan phim quốc tế Tokyo và Liên hoan phim quốc tế Bắc Kinh, thu về hơn 30 giải thưởng tại các sự kiện điện ảnh này, đồng thời được cho là phim điện ảnh Việt Nam đoạt nhiều giải thưởng quốc tế nhất từ trước tới nay.",
+        "Song lang ngoài ra cũng được khởi chiếu thương mại tại thị trường Nhật Bản và Hoa Kỳ."
+      ],
+      "en_sentences": [
+        "Since late 2018, the film has been sent to compete and be screened at many international film festivals, including the Tokyo International Film Festival and the Beijing International Film Festival, winning more than 30 awards at these film events, and it is said to be the feature film from Việt Nam that has won the most international awards to date.",
+        "Song lang has also been released commercially in the Japanese and United States markets."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 4,
+      "chapter_name": "Song lang (phim)"
+    },
+    {
+      "id": "wikipediavibest-0030",
+      "vi": "Bưu điện Hà Nội (hay còn gọi là Bưu điện Bờ Hồ; tiếng Pháp: Postes et Télégraphes à Hanoi) là một công trình nằm đối diện với hồ Hoàn Kiếm, Hà Nội, gồm ba tòa nhà bưu điện tọa lạc tại các phố Đinh Tiên Hoàng, Lê Thạch và Đinh Lễ, được xây dựng theo phong cách kiến trúc tân cổ điển và Art Deco.",
+      "en": "The Hà Nội Post Office (also known as the Bờ Hồ Post Office; French: Postes et Télégraphes à Hanoi) is a building facing Hoàn Kiếm Lake, Hà Nội, consisting of three post office buildings located on Đinh Tiên Hoàng, Lê Thạch, and Đinh Lễ streets, built in the Neoclassical and Art Deco architectural styles.",
+      "vi_sentences": [
+        "Bưu điện Hà Nội (hay còn gọi là Bưu điện Bờ Hồ; tiếng Pháp: Postes et Télégraphes à Hanoi) là một công trình nằm đối diện với hồ Hoàn Kiếm, Hà Nội, gồm ba tòa nhà bưu điện tọa lạc tại các phố Đinh Tiên Hoàng, Lê Thạch và Đinh Lễ, được xây dựng theo phong cách kiến trúc tân cổ điển và Art Deco."
+      ],
+      "en_sentences": [
+        "The Hà Nội Post Office (also known as the Bờ Hồ Post Office; French: Postes et Télégraphes à Hanoi) is a building facing Hoàn Kiếm Lake, Hà Nội, consisting of three post office buildings located on Đinh Tiên Hoàng, Lê Thạch, and Đinh Lễ streets, built in the Neoclassical and Art Deco architectural styles."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 5,
+      "chapter_name": "Bưu điện Hà Nội"
+    },
+    {
+      "id": "wikipediavibest-0031",
+      "vi": "Tòa nhà đầu tiên nằm trong bốn vị trí ở bốn cạnh của Vườn hoa Chí Linh và giáp với phố Lê Thạch, từng trải qua nhiều đợt cải tạo mở rộng so với thiết kế ban đầu. Tòa nhà thứ hai (tòa bưu điện trung tâm) hoàn thành vào năm 1901 trên nền một phần của chùa Báo Ân đã bị phá và do Henri Vildieu thiết kế.",
+      "en": "The first building lies among the four positions on the four sides of the Chí Linh Garden and borders Lê Thạch Street; it has undergone several rounds of renovation and expansion beyond its original design. The second building (the central post office building) was completed in 1901 on part of the site of the Báo Ân Pagoda, which had been demolished, and was designed by Henri Vildieu.",
+      "vi_sentences": [
+        "Tòa nhà đầu tiên nằm trong bốn vị trí ở bốn cạnh của Vườn hoa Chí Linh và giáp với phố Lê Thạch, từng trải qua nhiều đợt cải tạo mở rộng so với thiết kế ban đầu.",
+        "Tòa nhà thứ hai (tòa bưu điện trung tâm) hoàn thành vào năm 1901 trên nền một phần của chùa Báo Ân đã bị phá và do Henri Vildieu thiết kế."
+      ],
+      "en_sentences": [
+        "The first building lies among the four positions on the four sides of the Chí Linh Garden and borders Lê Thạch Street; it has undergone several rounds of renovation and expansion beyond its original design.",
+        "The second building (the central post office building) was completed in 1901 on part of the site of the Báo Ân Pagoda, which had been demolished, and was designed by Henri Vildieu."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 5,
+      "chapter_name": "Bưu điện Hà Nội"
+    },
+    {
+      "id": "wikipediavibest-0032",
+      "vi": "Đến đầu những năm 1940 hoặc cuối những năm 1930, một tòa nhà mới giáp với phố Đinh Lễ ngày nay đã được xây tiếp, tạo nên dãy công trình nằm dọc trên phố Đinh Tiên Hoàng, với mặt chính hướng ra phía hồ Gươm.",
+      "en": "By the early 1940s or the late 1930s, a new building bordering present-day Đinh Lễ Street had been added, forming a row of buildings along Đinh Tiên Hoàng Street, with the main facade facing Gươm Lake.",
+      "vi_sentences": [
+        "Đến đầu những năm 1940 hoặc cuối những năm 1930, một tòa nhà mới giáp với phố Đinh Lễ ngày nay đã được xây tiếp, tạo nên dãy công trình nằm dọc trên phố Đinh Tiên Hoàng, với mặt chính hướng ra phía hồ Gươm."
+      ],
+      "en_sentences": [
+        "By the early 1940s or the late 1930s, a new building bordering present-day Đinh Lễ Street had been added, forming a row of buildings along Đinh Tiên Hoàng Street, with the main facade facing Gươm Lake."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 5,
+      "chapter_name": "Bưu điện Hà Nội"
+    },
+    {
+      "id": "wikipediavibest-0033",
+      "vi": "Sau này, trong những năm thập niên 1970, công trình cũ của tòa bưu điện trung tâm bị phá dỡ và xây lại thành một tòa nhà cao năm tầng có cột đồng hồ lắp trên đỉnh, mà đồng hồ cùng với biển chữ của công trình đến nay đã trở thành một trong những biểu tượng văn hóa Hà Nội.",
+      "en": "Later, in the 1970s, the old structure of the central post office building was demolished and rebuilt as a five-story building with a clock tower mounted on top, and the clock, together with the building’s lettered sign, has since become one of the cultural symbols of Hà Nội.",
+      "vi_sentences": [
+        "Sau này, trong những năm thập niên 1970, công trình cũ của tòa bưu điện trung tâm bị phá dỡ và xây lại thành một tòa nhà cao năm tầng có cột đồng hồ lắp trên đỉnh, mà đồng hồ cùng với biển chữ của công trình đến nay đã trở thành một trong những biểu tượng văn hóa Hà Nội."
+      ],
+      "en_sentences": [
+        "Later, in the 1970s, the old structure of the central post office building was demolished and rebuilt as a five-story building with a clock tower mounted on top, and the clock, together with the building’s lettered sign, has since become one of the cultural symbols of Hà Nội."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 5,
+      "chapter_name": "Bưu điện Hà Nội"
+    },
+    {
+      "id": "wikipediavibest-0034",
+      "vi": "Đô thị cổ Hội An hay Phố cổ Hội An là một đô thị cổ nằm ở hạ lưu sông Thu Bồn, thuộc vùng đồng bằng ven biển thành phố Đà Nẵng, Việt Nam, cách trung tâm thành phố khoảng 30 km về phía Nam. Nhờ những yếu tố địa lý và khí hậu thuận lợi, Hội An từng là một thương cảng quốc tế sầm uất, nơi gặp gỡ của những thuyền buôn Nhật Bản, Trung Quốc và phương Tây trong suốt thế kỷ XVII và XVIII.",
+      "en": "Hội An Ancient Town, or Hội An Old Town, is an ancient urban settlement located on the lower reaches of the Thu Bồn River, in the coastal plain of the city of Đà Nẵng, Việt Nam, about 30 km south of the city center. Thanks to favorable geographic and climatic factors, Hội An was once a bustling international trading port, a meeting place for Japanese, Chinese, and Western merchant ships throughout the 17th and 18th centuries.",
+      "vi_sentences": [
+        "Đô thị cổ Hội An hay Phố cổ Hội An là một đô thị cổ nằm ở hạ lưu sông Thu Bồn, thuộc vùng đồng bằng ven biển thành phố Đà Nẵng, Việt Nam, cách trung tâm thành phố khoảng 30 km về phía Nam.",
+        "Nhờ những yếu tố địa lý và khí hậu thuận lợi, Hội An từng là một thương cảng quốc tế sầm uất, nơi gặp gỡ của những thuyền buôn Nhật Bản, Trung Quốc và phương Tây trong suốt thế kỷ XVII và XVIII."
+      ],
+      "en_sentences": [
+        "Hội An Ancient Town, or Hội An Old Town, is an ancient urban settlement located on the lower reaches of the Thu Bồn River, in the coastal plain of the city of Đà Nẵng, Việt Nam, about 30 km south of the city center.",
+        "Thanks to favorable geographic and climatic factors, Hội An was once a bustling international trading port, a meeting place for Japanese, Chinese, and Western merchant ships throughout the 17th and 18th centuries."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 6,
+      "chapter_name": "Phố cổ Hội An"
+    },
+    {
+      "id": "wikipediavibest-0035",
+      "vi": "Trước thời kỳ này, nơi đây cũng từng có những dấu tích của thương cảng Chăm Pa hay được nhắc đến cùng con đường tơ lụa trên biển. Thế kỷ XIX, do giao thông đường thủy ở đây không còn thuận tiện, cảng thị Hội An dần suy thoái, nhường chỗ cho Đà Nẵng khi đó đang được người Pháp xây dựng.",
+      "en": "Before this period, the place also bore traces of a Champa trading port that is often mentioned together with the maritime Silk Road. In the 19th century, because waterway transport here was no longer convenient, the port town of Hội An gradually declined, giving way to Đà Nẵng, which the French were then building.",
+      "vi_sentences": [
+        "Trước thời kỳ này, nơi đây cũng từng có những dấu tích của thương cảng Chăm Pa hay được nhắc đến cùng con đường tơ lụa trên biển.",
+        "Thế kỷ XIX, do giao thông đường thủy ở đây không còn thuận tiện, cảng thị Hội An dần suy thoái, nhường chỗ cho Đà Nẵng khi đó đang được người Pháp xây dựng."
+      ],
+      "en_sentences": [
+        "Before this period, the place also bore traces of a Champa trading port that is often mentioned together with the maritime Silk Road.",
+        "In the 19th century, because waterway transport here was no longer convenient, the port town of Hội An gradually declined, giving way to Đà Nẵng, which the French were then building."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 6,
+      "chapter_name": "Phố cổ Hội An"
+    },
+    {
+      "id": "wikipediavibest-0036",
+      "vi": "Hội An may mắn không bị tàn phá trong hai cuộc chiến tranh và tránh được quá trình đô thị hóa ồ ạt cuối thế kỷ XX. Bắt đầu từ thập niên 1980, những giá trị kiến trúc và văn hóa của đô thị cổ Hội An dần được giới học giả và cả du khách chú ý, khiến nơi đây trở thành một trong những điểm du lịch hấp dẫn của Việt Nam.",
+      "en": "Hội An was fortunate not to be destroyed in the two wars and escaped the massive urbanization of the late 20th century. Beginning in the 1980s, the architectural and cultural values of the ancient town of Hội An gradually drew the attention of scholars and tourists alike, making it one of the attractive tourist destinations of Việt Nam.",
+      "vi_sentences": [
+        "Hội An may mắn không bị tàn phá trong hai cuộc chiến tranh và tránh được quá trình đô thị hóa ồ ạt cuối thế kỷ XX.",
+        "Bắt đầu từ thập niên 1980, những giá trị kiến trúc và văn hóa của đô thị cổ Hội An dần được giới học giả và cả du khách chú ý, khiến nơi đây trở thành một trong những điểm du lịch hấp dẫn của Việt Nam."
+      ],
+      "en_sentences": [
+        "Hội An was fortunate not to be destroyed in the two wars and escaped the massive urbanization of the late 20th century.",
+        "Beginning in the 1980s, the architectural and cultural values of the ancient town of Hội An gradually drew the attention of scholars and tourists alike, making it one of the attractive tourist destinations of Việt Nam."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 6,
+      "chapter_name": "Phố cổ Hội An"
+    },
+    {
+      "id": "wikipediavibest-0056",
+      "vi": "Đà Lạt là một vùng đất may mắn sở hữu nhiều di sản kiến trúc giá trị, ví dụ như bảo tàng lưu trữ kiến trúc thuộc địa thế kỷ XX,... Từ một đô thị nghỉ dưỡng do người Pháp xây dựng, qua hơn một thế kỷ, Đà Lạt ngày nay đã trở thành một đô thị du lịch nổi tiếng với hơn 200 nghìn người dân, trung tâm chính trị, kinh tế và văn hóa của tỉnh Lâm Đồng và vùng Tây Nguyên.",
+      "en": "Đà Lạt is a land fortunate to possess much valuable architectural heritage, for example a museum archive of 20th-century colonial architecture,... From a resort town built by the French, over more than a century Đà Lạt has today become a famous tourist city with more than 200 thousand residents, the political, economic, and cultural center of Lâm Đồng province and the Central Highlands region.",
+      "vi_sentences": [
+        "Đà Lạt là một vùng đất may mắn sở hữu nhiều di sản kiến trúc giá trị, ví dụ như bảo tàng lưu trữ kiến trúc thuộc địa thế kỷ XX,...",
+        "Từ một đô thị nghỉ dưỡng do người Pháp xây dựng, qua hơn một thế kỷ, Đà Lạt ngày nay đã trở thành một đô thị du lịch nổi tiếng với hơn 200 nghìn người dân, trung tâm chính trị, kinh tế và văn hóa của tỉnh Lâm Đồng và vùng Tây Nguyên."
+      ],
+      "en_sentences": [
+        "Đà Lạt is a land fortunate to possess much valuable architectural heritage, for example a museum archive of 20th-century colonial architecture,...",
+        "From a resort town built by the French, over more than a century Đà Lạt has today become a famous tourist city with more than 200 thousand residents, the political, economic, and cultural center of Lâm Đồng province and the Central Highlands region."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 7,
+      "chapter_name": "Kiến trúc Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0057",
+      "vi": "Lịch sử phát triển quy hoạch đô thị Đà Lạt nửa đầu thế kỷ XX dường như gắn liền với sự phát triển nghệ thuật quy hoạch đương đại của thế giới.",
+      "en": "The history of the development of Đà Lạt’s urban planning in the first half of the 20th century seems closely bound up with the development of the contemporary art of planning in the world.",
+      "vi_sentences": [
+        "Lịch sử phát triển quy hoạch đô thị Đà Lạt nửa đầu thế kỷ XX dường như gắn liền với sự phát triển nghệ thuật quy hoạch đương đại của thế giới."
+      ],
+      "en_sentences": [
+        "The history of the development of Đà Lạt’s urban planning in the first half of the 20th century seems closely bound up with the development of the contemporary art of planning in the world."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 7,
+      "chapter_name": "Kiến trúc Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0058",
+      "vi": "Từ chương trình xây dựng của Toàn quyền Paul Doumer, đồ án tổng quát áp dụng phương pháp quy hoạch phân khu chức năng của thị trưởng đầu tiên Paul Champoudry, đến những bản quy hoạch của các kiến trúc sư Hébrard năm 1923, Pineau năm 1933, Mondet năm 1940 và Lagisquet năm 1943, Đà Lạt luôn hiện lên như một thành phố nghỉ dưỡng miền núi kiểu mẫu với cảnh quan thiên nhiên tươi đẹp.",
+      "en": "From the construction program of Governor-General Paul Doumer and the general scheme of the first mayor, Paul Champoudry, which applied the functional-zoning method of planning, to the plans of the architects Hébrard in 1923, Pineau in 1933, Mondet in 1940, and Lagisquet in 1943, Đà Lạt has always appeared as a model mountain resort city with a beautiful natural landscape.",
+      "vi_sentences": [
+        "Từ chương trình xây dựng của Toàn quyền Paul Doumer, đồ án tổng quát áp dụng phương pháp quy hoạch phân khu chức năng của thị trưởng đầu tiên Paul Champoudry, đến những bản quy hoạch của các kiến trúc sư Hébrard năm 1923, Pineau năm 1933, Mondet năm 1940 và Lagisquet năm 1943, Đà Lạt luôn hiện lên như một thành phố nghỉ dưỡng miền núi kiểu mẫu với cảnh quan thiên nhiên tươi đẹp."
+      ],
+      "en_sentences": [
+        "From the construction program of Governor-General Paul Doumer and the general scheme of the first mayor, Paul Champoudry, which applied the functional-zoning method of planning, to the plans of the architects Hébrard in 1923, Pineau in 1933, Mondet in 1940, and Lagisquet in 1943, Đà Lạt has always appeared as a model mountain resort city with a beautiful natural landscape."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 7,
+      "chapter_name": "Kiến trúc Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0059",
+      "vi": "Tuy chứa đựng những quan điểm đôi khi khác biệt, nhưng các đồ án quy hoạch thành phố luôn mang tính kế thừa lẫn nhau và được điều chỉnh để phù hợp với điều kiện thực tế từng thời kỳ.",
+      "en": "Although they contained views that sometimes differed, the city’s planning schemes always built on one another and were adjusted to suit the actual conditions of each period.",
+      "vi_sentences": [
+        "Tuy chứa đựng những quan điểm đôi khi khác biệt, nhưng các đồ án quy hoạch thành phố luôn mang tính kế thừa lẫn nhau và được điều chỉnh để phù hợp với điều kiện thực tế từng thời kỳ."
+      ],
+      "en_sentences": [
+        "Although they contained views that sometimes differed, the city’s planning schemes always built on one another and were adjusted to suit the actual conditions of each period."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 7,
+      "chapter_name": "Kiến trúc Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0060",
+      "vi": "Với sự nhất quán trong việc thực thi ý tưởng xây dựng một thành phố cảnh quan, các kiến trúc sư người Pháp đã tạo nên những đặc điểm nổi trội của kiến trúc đô thị Đà Lạt – như quy hoạch đô thị theo bố cục tự do, hạn chế can thiệp vào địa hình, các con phố uốn lượn theo đồi núi và thung lũng, những phân khu chức năng bố trí linh hoạt... – ít có thể thấy ở những thành phố khác của Việt Nam.",
+      "en": "Consistent in carrying out the idea of building a landscape city, the French architects created the outstanding features of Đà Lạt’s urban architecture – such as urban planning on a free layout, limited intervention in the terrain, streets winding along the hills and valleys, functional zones arranged flexibly... – features that can rarely be seen in other cities of Việt Nam.",
+      "vi_sentences": [
+        "Với sự nhất quán trong việc thực thi ý tưởng xây dựng một thành phố cảnh quan, các kiến trúc sư người Pháp đã tạo nên những đặc điểm nổi trội của kiến trúc đô thị Đà Lạt – như quy hoạch đô thị theo bố cục tự do, hạn chế can thiệp vào địa hình, các con phố uốn lượn theo đồi núi và thung lũng, những phân khu chức năng bố trí linh hoạt...",
+        "– ít có thể thấy ở những thành phố khác của Việt Nam."
+      ],
+      "en_sentences": [
+        "Consistent in carrying out the idea of building a landscape city, the French architects created the outstanding features of Đà Lạt’s urban architecture – such as urban planning on a free layout, limited intervention in the terrain, streets winding along the hills and valleys, functional zones arranged flexibly...",
+        "– features that can rarely be seen in other cities of Việt Nam."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 7,
+      "chapter_name": "Kiến trúc Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0061",
+      "vi": "Với lịch sử hơn 100 năm, Đà Lạt tuy không phải một thành phố cổ kính nhưng cũng đã xây dựng được cho mình không ít những công trình kiến trúc độc đáo, đa dạng về thể loại và phong phú về phong cách. Những công trình kiến trúc xuất hiện dưới thời thuộc địa đều có cơ sở thiết kế phù hợp với điều kiện tự nhiên của địa phương và điều kiện sinh hoạt của cư dân.",
+      "en": "With a history of more than 100 years, Đà Lạt, though not an ancient city, has nonetheless built for itself a good many unique architectural works, diverse in type and rich in style. The architectural works that appeared in the colonial period were all designed on a basis suited to the natural conditions of the locality and the living conditions of its residents.",
+      "vi_sentences": [
+        "Với lịch sử hơn 100 năm, Đà Lạt tuy không phải một thành phố cổ kính nhưng cũng đã xây dựng được cho mình không ít những công trình kiến trúc độc đáo, đa dạng về thể loại và phong phú về phong cách.",
+        "Những công trình kiến trúc xuất hiện dưới thời thuộc địa đều có cơ sở thiết kế phù hợp với điều kiện tự nhiên của địa phương và điều kiện sinh hoạt của cư dân."
+      ],
+      "en_sentences": [
+        "With a history of more than 100 years, Đà Lạt, though not an ancient city, has nonetheless built for itself a good many unique architectural works, diverse in type and rich in style.",
+        "The architectural works that appeared in the colonial period were all designed on a basis suited to the natural conditions of the locality and the living conditions of its residents."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 7,
+      "chapter_name": "Kiến trúc Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0062",
+      "vi": "Tuy Đà Lạt mang dấu ấn của các nhà kiến trúc người Pháp, nhưng những kiến trúc sư này khi sáng tác, thiết kế các công trình cũng đã chịu ảnh hưởng của đặc điểm thiên nhiên, đặc biệt là những điều kiện về khí hậu, thời tiết và cảnh quan môi trường nơi đây.",
+      "en": "Although Đà Lạt bears the mark of French architects, these architects, in creating and designing the buildings, were also influenced by the features of the natural setting, especially the conditions of climate, weather, and the environmental landscape of the place.",
+      "vi_sentences": [
+        "Tuy Đà Lạt mang dấu ấn của các nhà kiến trúc người Pháp, nhưng những kiến trúc sư này khi sáng tác, thiết kế các công trình cũng đã chịu ảnh hưởng của đặc điểm thiên nhiên, đặc biệt là những điều kiện về khí hậu, thời tiết và cảnh quan môi trường nơi đây."
+      ],
+      "en_sentences": [
+        "Although Đà Lạt bears the mark of French architects, these architects, in creating and designing the buildings, were also influenced by the features of the natural setting, especially the conditions of climate, weather, and the environmental landscape of the place."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 7,
+      "chapter_name": "Kiến trúc Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0063",
+      "vi": "Trải qua một thời gian dài xây dựng thành phố, phong cách kiến trúc của các công trình đã có nhiều thay đổi, từ phong cách kiến trúc thuộc địa tiền kỳ đơn giản, đến phong cách Tân cổ điển, phong cách kiến trúc địa phương Pháp, và phong cách kiến trúc hiện đại.",
+      "en": "Over the long period of building the city, the architectural style of its buildings went through many changes, from the simple early colonial architectural style, to the Neoclassical style, the French regional architectural style, and the modern architectural style.",
+      "vi_sentences": [
+        "Trải qua một thời gian dài xây dựng thành phố, phong cách kiến trúc của các công trình đã có nhiều thay đổi, từ phong cách kiến trúc thuộc địa tiền kỳ đơn giản, đến phong cách Tân cổ điển, phong cách kiến trúc địa phương Pháp, và phong cách kiến trúc hiện đại."
+      ],
+      "en_sentences": [
+        "Over the long period of building the city, the architectural style of its buildings went through many changes, from the simple early colonial architectural style, to the Neoclassical style, the French regional architectural style, and the modern architectural style."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 7,
+      "chapter_name": "Kiến trúc Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0064",
+      "vi": "Bên cạnh các công trình kiến trúc Pháp, kiến trúc Đà Lạt còn trở nên đa dạng hơn nhờ những ngôi chùa, thiền viện mang đậm nét Á Đông, những công trình mang nét kiến trúc của cư dân bản địa và những công trình do các kiến trúc sư Việt Nam thiết kế.",
+      "en": "Besides the works of French architecture, Đà Lạt’s architecture became still more diverse thanks to pagodas and Zen monasteries strongly marked by an East Asian character, works bearing the architectural features of the indigenous inhabitants, and works designed by architects of Việt Nam.",
+      "vi_sentences": [
+        "Bên cạnh các công trình kiến trúc Pháp, kiến trúc Đà Lạt còn trở nên đa dạng hơn nhờ những ngôi chùa, thiền viện mang đậm nét Á Đông, những công trình mang nét kiến trúc của cư dân bản địa và những công trình do các kiến trúc sư Việt Nam thiết kế."
+      ],
+      "en_sentences": [
+        "Besides the works of French architecture, Đà Lạt’s architecture became still more diverse thanks to pagodas and Zen monasteries strongly marked by an East Asian character, works bearing the architectural features of the indigenous inhabitants, and works designed by architects of Việt Nam."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 7,
+      "chapter_name": "Kiến trúc Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0065",
+      "vi": "Dù chịu ảnh hưởng bởi nhiều phong cách kiến trúc khác nhau, nhưng hầu hết các công trình nổi tiếng của Đà Lạt đều hòa hợp với thiên nhiên, tạo nên những nét chấm phá trong bức tranh cảnh quan của phường.",
+      "en": "Though influenced by many different architectural styles, most of Đà Lạt’s famous buildings are in harmony with nature, adding accents to the picture of the ward’s landscape.",
+      "vi_sentences": [
+        "Dù chịu ảnh hưởng bởi nhiều phong cách kiến trúc khác nhau, nhưng hầu hết các công trình nổi tiếng của Đà Lạt đều hòa hợp với thiên nhiên, tạo nên những nét chấm phá trong bức tranh cảnh quan của phường."
+      ],
+      "en_sentences": [
+        "Though influenced by many different architectural styles, most of Đà Lạt’s famous buildings are in harmony with nature, adding accents to the picture of the ward’s landscape."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 7,
+      "chapter_name": "Kiến trúc Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0066",
+      "vi": "Tuy vậy, sau một thời gian dài phát triển thiếu quy hoạch và buông lỏng quản lý, kiến trúc đặc sắc của Đà Lạt đã chịu nhiều biến dạng. Những ngôi nhà xây cất trái phép, không phù hợp với quy hoạch, những công trình quy mô lớn phá vỡ cảnh quan, những ngôi nhà ống, nhà hộp xuất hiện dày đặc ở khu vực trung tâm, những khu rừng nội ô bị tàn phá... tất cả đã khiến bộ mặt kiến trúc của thành phố trở nên nhem nhuốc.",
+      "en": "However, after a long period of development without planning and with lax management, Đà Lạt’s distinctive architecture has suffered much distortion. Houses built illegally and out of keeping with the plans, large-scale buildings that break up the landscape, tube houses and box houses appearing densely in the central area, inner-city forests destroyed... all have left the city’s architectural face grimy.",
+      "vi_sentences": [
+        "Tuy vậy, sau một thời gian dài phát triển thiếu quy hoạch và buông lỏng quản lý, kiến trúc đặc sắc của Đà Lạt đã chịu nhiều biến dạng.",
+        "Những ngôi nhà xây cất trái phép, không phù hợp với quy hoạch, những công trình quy mô lớn phá vỡ cảnh quan, những ngôi nhà ống, nhà hộp xuất hiện dày đặc ở khu vực trung tâm, những khu rừng nội ô bị tàn phá... tất cả đã khiến bộ mặt kiến trúc của thành phố trở nên nhem nhuốc."
+      ],
+      "en_sentences": [
+        "However, after a long period of development without planning and with lax management, Đà Lạt’s distinctive architecture has suffered much distortion.",
+        "Houses built illegally and out of keeping with the plans, large-scale buildings that break up the landscape, tube houses and box houses appearing densely in the central area, inner-city forests destroyed... all have left the city’s architectural face grimy."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 7,
+      "chapter_name": "Kiến trúc Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0067",
+      "vi": "Không ít những công trình kiến trúc giá trị chịu sự tàn phá của thời gian mà không có được sự bảo tồn chu đáo, nhiều ngôi biệt thự cổ bị bỏ hoang hoặc biến thành chung cư, nhà trọ. Năm 2010, chính quyền tỉnh Lâm Đồng thông báo quyết định mời một nhóm kiến trúc sư thuộc Viện Thiết kế quy hoạch đô thị Paris và một công ty thiết kế quy hoạch khác của Pháp thực hiện quy hoạch lại Đà Lạt.",
+      "en": "A good many valuable architectural works have suffered the ravages of time without careful conservation, and many old villas have been abandoned or turned into apartment buildings and boarding houses. In 2010, the government of Lâm Đồng province announced a decision to invite a group of architects from the Paris Urban Planning and Design Institute and another French planning and design company to carry out a re-planning of Đà Lạt.",
+      "vi_sentences": [
+        "Không ít những công trình kiến trúc giá trị chịu sự tàn phá của thời gian mà không có được sự bảo tồn chu đáo, nhiều ngôi biệt thự cổ bị bỏ hoang hoặc biến thành chung cư, nhà trọ.",
+        "Năm 2010, chính quyền tỉnh Lâm Đồng thông báo quyết định mời một nhóm kiến trúc sư thuộc Viện Thiết kế quy hoạch đô thị Paris và một công ty thiết kế quy hoạch khác của Pháp thực hiện quy hoạch lại Đà Lạt."
+      ],
+      "en_sentences": [
+        "A good many valuable architectural works have suffered the ravages of time without careful conservation, and many old villas have been abandoned or turned into apartment buildings and boarding houses.",
+        "In 2010, the government of Lâm Đồng province announced a decision to invite a group of architects from the Paris Urban Planning and Design Institute and another French planning and design company to carry out a re-planning of Đà Lạt."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 7,
+      "chapter_name": "Kiến trúc Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0041",
+      "vi": "Viện Viễn Đông Bác cổ (tiếng Pháp: École française d'Extrême-Orient, viết tắt EFEO) là một trung tâm nghiên cứu của Pháp về Đông phương học, chủ yếu trên thực địa. Tiền thân là Phái đoàn Khảo cổ tại Đông Dương từ năm 1898 và chính thức thành lập với tên gọi Viện Viễn Đông Bác cổ ngày 20 tháng 1 năm 1900, Viện có nhiệm vụ nghiên cứu, khai quật khảo cổ trên toàn bán đảo Đông Dương.",
+      "en": "The Far East Institute of Antiquities (French: École française d'Extrême-Orient, abbreviated EFEO) is a French research center for Oriental studies, working chiefly in the field. Its predecessor was the Archaeological Mission in Indochina, from 1898, and it was officially founded under the name Far East Institute of Antiquities on January 20, 1900; the Institute was charged with research and archaeological excavation throughout the Indochinese Peninsula.",
+      "vi_sentences": [
+        "Viện Viễn Đông Bác cổ (tiếng Pháp: École française d'Extrême-Orient, viết tắt EFEO) là một trung tâm nghiên cứu của Pháp về Đông phương học, chủ yếu trên thực địa.",
+        "Tiền thân là Phái đoàn Khảo cổ tại Đông Dương từ năm 1898 và chính thức thành lập với tên gọi Viện Viễn Đông Bác cổ ngày 20 tháng 1 năm 1900, Viện có nhiệm vụ nghiên cứu, khai quật khảo cổ trên toàn bán đảo Đông Dương."
+      ],
+      "en_sentences": [
+        "The Far East Institute of Antiquities (French: École française d'Extrême-Orient, abbreviated EFEO) is a French research center for Oriental studies, working chiefly in the field.",
+        "Its predecessor was the Archaeological Mission in Indochina, from 1898, and it was officially founded under the name Far East Institute of Antiquities on January 20, 1900; the Institute was charged with research and archaeological excavation throughout the Indochinese Peninsula."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 8,
+      "chapter_name": "Viện Viễn Đông Bác cổ"
+    },
+    {
+      "id": "wikipediavibest-0042",
+      "vi": "Trụ sở đầu tiên của Viện Viễn Đông Bác Cổ ở Sài Gòn, Nam Kỳ trong ngày đầu thành lập năm 1900, tới năm 1902 Viện dời ra Hà Nội. Bởi các biến động của thời cuộc chiến tranh, năm 1957, Viện phải rời Hà Nội tới Campuchia, sau đó lại rời Phnôm Pênh về Paris năm 1975. Hiện nay, Viện Viễn Đông Bác cổ thuộc Bộ Giáo dục đại học và Nghiên cứu Pháp, có 17 trung tâm nghiên cứu tại 12 quốc gia châu Á.",
+      "en": "The first headquarters of the Far East Institute of Antiquities was in Sài Gòn, Cochinchina, when it was founded in 1900; in 1902 the Institute moved to Hà Nội. Because of the upheavals of the wartime situation, in 1957 the Institute had to leave Hà Nội for Cambodia, and later it left Phnom Penh for Paris in 1975. Today, the Far East Institute of Antiquities comes under the French Ministry of Higher Education and Research and has 17 research centers in 12 Asian countries.",
+      "vi_sentences": [
+        "Trụ sở đầu tiên của Viện Viễn Đông Bác Cổ ở Sài Gòn, Nam Kỳ trong ngày đầu thành lập năm 1900, tới năm 1902 Viện dời ra Hà Nội.",
+        "Bởi các biến động của thời cuộc chiến tranh, năm 1957, Viện phải rời Hà Nội tới Campuchia, sau đó lại rời Phnôm Pênh về Paris năm 1975.",
+        "Hiện nay, Viện Viễn Đông Bác cổ thuộc Bộ Giáo dục đại học và Nghiên cứu Pháp, có 17 trung tâm nghiên cứu tại 12 quốc gia châu Á."
+      ],
+      "en_sentences": [
+        "The first headquarters of the Far East Institute of Antiquities was in Sài Gòn, Cochinchina, when it was founded in 1900; in 1902 the Institute moved to Hà Nội.",
+        "Because of the upheavals of the wartime situation, in 1957 the Institute had to leave Hà Nội for Cambodia, and later it left Phnom Penh for Paris in 1975.",
+        "Today, the Far East Institute of Antiquities comes under the French Ministry of Higher Education and Research and has 17 research centers in 12 Asian countries."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 8,
+      "chapter_name": "Viện Viễn Đông Bác cổ"
+    },
+    {
+      "id": "wikipediavibest-0043",
+      "vi": "Trong hơn một thế kỷ tồn tại, Viện Viễn Đông Bác cổ đã đạt được nhiều thành tựu quan trọng về Đông phương học. Tạp chí nghiên cứu Bulletin de l'École française d'Extrême-Orient (Tập san Viện Viễn Đông Bác cổ, viết tắt BEFEO), đã trở nên quen thuộc trong phần danh mục tham khảo của nhiều sách, bài viết về khảo cổ và lịch sử Á châu. Viện Viễn Đông Bác cổ cũng có những ảnh hưởng quan trọng đối với các sử gia Việt Nam thế kỷ 20.",
+      "en": "In more than a century of existence, the Far East Institute of Antiquities has made many important achievements in Oriental studies. The research journal Bulletin de l'École française d'Extrême-Orient (Bulletin of the Far East Institute of Antiquities, abbreviated BEFEO) has become a familiar name in the bibliographies of many books and articles on the archaeology and history of Asia. The Far East Institute of Antiquities has also had important influences on Vietnamese historians of the 20th century.",
+      "vi_sentences": [
+        "Trong hơn một thế kỷ tồn tại, Viện Viễn Đông Bác cổ đã đạt được nhiều thành tựu quan trọng về Đông phương học.",
+        "Tạp chí nghiên cứu Bulletin de l'École française d'Extrême-Orient (Tập san Viện Viễn Đông Bác cổ, viết tắt BEFEO), đã trở nên quen thuộc trong phần danh mục tham khảo của nhiều sách, bài viết về khảo cổ và lịch sử Á châu.",
+        "Viện Viễn Đông Bác cổ cũng có những ảnh hưởng quan trọng đối với các sử gia Việt Nam thế kỷ 20."
+      ],
+      "en_sentences": [
+        "In more than a century of existence, the Far East Institute of Antiquities has made many important achievements in Oriental studies.",
+        "The research journal Bulletin de l'École française d'Extrême-Orient (Bulletin of the Far East Institute of Antiquities, abbreviated BEFEO) has become a familiar name in the bibliographies of many books and articles on the archaeology and history of Asia.",
+        "The Far East Institute of Antiquities has also had important influences on Vietnamese historians of the 20th century."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 8,
+      "chapter_name": "Viện Viễn Đông Bác cổ"
+    },
+    {
+      "id": "wikipediavibest-0044",
+      "vi": "Đà Lạt trước đây là thành phố tỉnh lỵ cũ của tỉnh Lâm Đồng, Việt Nam. Nay là toàn bộ các phường Xuân Hương – Đà Lạt, Cam Ly – Đà Lạt, Xuân Trường – Đà Lạt, Lâm Viên – Đà Lạt và một phần phường Lang Biang – Đà Lạt thuộc tỉnh.",
+      "en": "Đà Lạt was formerly the provincial capital city of Lâm Đồng province, Việt Nam. It is now the whole of the Xuân Hương – Đà Lạt, Cam Ly – Đà Lạt, Xuân Trường – Đà Lạt, and Lâm Viên – Đà Lạt wards and part of the Lang Biang – Đà Lạt ward, in the province.",
+      "vi_sentences": [
+        "Đà Lạt trước đây là thành phố tỉnh lỵ cũ của tỉnh Lâm Đồng, Việt Nam.",
+        "Nay là toàn bộ các phường Xuân Hương – Đà Lạt, Cam Ly – Đà Lạt, Xuân Trường – Đà Lạt, Lâm Viên – Đà Lạt và một phần phường Lang Biang – Đà Lạt thuộc tỉnh."
+      ],
+      "en_sentences": [
+        "Đà Lạt was formerly the provincial capital city of Lâm Đồng province, Việt Nam.",
+        "It is now the whole of the Xuân Hương – Đà Lạt, Cam Ly – Đà Lạt, Xuân Trường – Đà Lạt, and Lâm Viên – Đà Lạt wards and part of the Lang Biang – Đà Lạt ward, in the province."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 9,
+      "chapter_name": "Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0045",
+      "vi": "Từ xa xưa, vùng đất này vốn là địa bàn cư trú của những cư dân người Lạch, người Chil và người Srê thuộc dân tộc Cơ Ho. Cuối thế kỷ 19, khi tìm kiếm một địa điểm để xây dựng trạm nghỉ dưỡng dành cho người Pháp ở Đông Dương, Toàn quyền Paul Doumer đã quyết định chọn cao nguyên Lâm Viên theo đề nghị của bác sĩ Alexandre Yersin, người từng thám hiểm tới nơi đây vào năm 1893.",
+      "en": "Since ancient times, this land had been the home of the Lạch, Chil, and Srê peoples of the Cơ Ho ethnic group. At the end of the 19th century, while looking for a site to build a resort station for the French in Indochina, Governor-General Paul Doumer decided to choose the Lâm Viên Plateau on the recommendation of Dr. Alexandre Yersin, who had explored the area in 1893.",
+      "vi_sentences": [
+        "Từ xa xưa, vùng đất này vốn là địa bàn cư trú của những cư dân người Lạch, người Chil và người Srê thuộc dân tộc Cơ Ho.",
+        "Cuối thế kỷ 19, khi tìm kiếm một địa điểm để xây dựng trạm nghỉ dưỡng dành cho người Pháp ở Đông Dương, Toàn quyền Paul Doumer đã quyết định chọn cao nguyên Lâm Viên theo đề nghị của bác sĩ Alexandre Yersin, người từng thám hiểm tới nơi đây vào năm 1893."
+      ],
+      "en_sentences": [
+        "Since ancient times, this land had been the home of the Lạch, Chil, and Srê peoples of the Cơ Ho ethnic group.",
+        "At the end of the 19th century, while looking for a site to build a resort station for the French in Indochina, Governor-General Paul Doumer decided to choose the Lâm Viên Plateau on the recommendation of Dr. Alexandre Yersin, who had explored the area in 1893."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 9,
+      "chapter_name": "Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0046",
+      "vi": "Trong nửa đầu thế kỷ 20, từ một địa điểm hoang vu, người Pháp đã quy hoạch và xây dựng lên một thành phố xinh đẹp với những biệt thự, công sở, khách sạn và trường học, một trung tâm du lịch và giáo dục của Đông Dương khi đó.",
+      "en": "In the first half of the 20th century, from a wild and desolate site, the French planned and built a beautiful city with villas, government offices, hotels, and schools, a center of tourism and education for the Indochina of the time.",
+      "vi_sentences": [
+        "Trong nửa đầu thế kỷ 20, từ một địa điểm hoang vu, người Pháp đã quy hoạch và xây dựng lên một thành phố xinh đẹp với những biệt thự, công sở, khách sạn và trường học, một trung tâm du lịch và giáo dục của Đông Dương khi đó."
+      ],
+      "en_sentences": [
+        "In the first half of the 20th century, from a wild and desolate site, the French planned and built a beautiful city with villas, government offices, hotels, and schools, a center of tourism and education for the Indochina of the time."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 9,
+      "chapter_name": "Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0047",
+      "vi": "Trải qua những khoảng thời gian thăng trầm của hai cuộc chiến tranh cùng giai đoạn khó khăn những thập niên 1970–1980, Đà Lạt đã từng là một thành phố khá đông dân, đô thị loại I trực thuộc tỉnh, giữ vai trò trung tâm chính trị, kinh tế và văn hóa quan trọng của tỉnh Lâm Đồng và vùng Tây Nguyên.",
+      "en": "Through the ups and downs of two wars and the difficult period of the 1970s–1980s, Đà Lạt was once a fairly populous city, a class I urban area directly under the province, serving as an important political, economic, and cultural center of Lâm Đồng province and the Central Highlands region.",
+      "vi_sentences": [
+        "Trải qua những khoảng thời gian thăng trầm của hai cuộc chiến tranh cùng giai đoạn khó khăn những thập niên 1970–1980, Đà Lạt đã từng là một thành phố khá đông dân, đô thị loại I trực thuộc tỉnh, giữ vai trò trung tâm chính trị, kinh tế và văn hóa quan trọng của tỉnh Lâm Đồng và vùng Tây Nguyên."
+      ],
+      "en_sentences": [
+        "Through the ups and downs of two wars and the difficult period of the 1970s–1980s, Đà Lạt was once a fairly populous city, a class I urban area directly under the province, serving as an important political, economic, and cultural center of Lâm Đồng province and the Central Highlands region."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 9,
+      "chapter_name": "Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0048",
+      "vi": "Hiện nay, Thành phố Đà Lạt đã không còn tồn tại như một thành phố mà tồn tại dưới dạng địa danh và các phường trực thuộc tỉnh Lâm Đồng.",
+      "en": "Today, Đà Lạt City no longer exists as a city but exists as a place name and as wards directly under Lâm Đồng province.",
+      "vi_sentences": [
+        "Hiện nay, Thành phố Đà Lạt đã không còn tồn tại như một thành phố mà tồn tại dưới dạng địa danh và các phường trực thuộc tỉnh Lâm Đồng."
+      ],
+      "en_sentences": [
+        "Today, Đà Lạt City no longer exists as a city but exists as a place name and as wards directly under Lâm Đồng province."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 9,
+      "chapter_name": "Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0049",
+      "vi": "Với độ cao 1.500 m so với mực nước biển và được các dãy núi cùng quần hệ thực vật rừng bao quanh, Đà Lạt thừa hưởng một khí hậu miền núi ôn hòa và dịu mát quanh năm. Lịch sử hơn một thế kỷ cũng để lại cho thành phố một di sản kiến trúc giá trị, được ví như một bảo tàng kiến trúc châu Âu thế kỷ XX.",
+      "en": "At an elevation of 1,500 m above sea level and surrounded by mountain ranges and forest vegetation, Đà Lạt enjoys a mild mountain climate that is cool all year round. Its history of more than a century has also left the city a valuable architectural heritage, likened to a museum of 20th-century European architecture.",
+      "vi_sentences": [
+        "Với độ cao 1.500 m so với mực nước biển và được các dãy núi cùng quần hệ thực vật rừng bao quanh, Đà Lạt thừa hưởng một khí hậu miền núi ôn hòa và dịu mát quanh năm.",
+        "Lịch sử hơn một thế kỷ cũng để lại cho thành phố một di sản kiến trúc giá trị, được ví như một bảo tàng kiến trúc châu Âu thế kỷ XX."
+      ],
+      "en_sentences": [
+        "At an elevation of 1,500 m above sea level and surrounded by mountain ranges and forest vegetation, Đà Lạt enjoys a mild mountain climate that is cool all year round.",
+        "Its history of more than a century has also left the city a valuable architectural heritage, likened to a museum of 20th-century European architecture."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 9,
+      "chapter_name": "Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0050",
+      "vi": "Những tài nguyên thiên nhiên và nhân văn phong phú giúp Đà Lạt trở thành một trong những điểm du lịch nổi tiếng của Việt Nam, mỗi năm thu hút hàng triệu du khách tới thăm viếng và nghỉ dưỡng. Đà Lạt còn là một trung tâm giáo dục và nghiên cứu khoa học, một thành phố đa dạng về tôn giáo với sự hiện diện của hàng trăm ngôi chùa, nhà thờ, tu viện... một vùng nông nghiệp trù phú đặc biệt với những sản phẩm rau và hoa.",
+      "en": "Rich natural and cultural resources have helped make Đà Lạt one of the famous tourist destinations of Việt Nam, each year drawing millions of visitors who come to visit and to rest. Đà Lạt is also a center of education and scientific research, a city of religious diversity with hundreds of pagodas, churches, monasteries... a rich agricultural region, especially for its vegetables and flowers.",
+      "vi_sentences": [
+        "Những tài nguyên thiên nhiên và nhân văn phong phú giúp Đà Lạt trở thành một trong những điểm du lịch nổi tiếng của Việt Nam, mỗi năm thu hút hàng triệu du khách tới thăm viếng và nghỉ dưỡng.",
+        "Đà Lạt còn là một trung tâm giáo dục và nghiên cứu khoa học, một thành phố đa dạng về tôn giáo với sự hiện diện của hàng trăm ngôi chùa, nhà thờ, tu viện... một vùng nông nghiệp trù phú đặc biệt với những sản phẩm rau và hoa."
+      ],
+      "en_sentences": [
+        "Rich natural and cultural resources have helped make Đà Lạt one of the famous tourist destinations of Việt Nam, each year drawing millions of visitors who come to visit and to rest.",
+        "Đà Lạt is also a center of education and scientific research, a city of religious diversity with hundreds of pagodas, churches, monasteries... a rich agricultural region, especially for its vegetables and flowers."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 9,
+      "chapter_name": "Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0051",
+      "vi": "Nhờ khí hậu ôn hòa, cảnh quan thiên nhiên tươi đẹp và di sản kiến trúc phong phú, Đà Lạt còn được biết đến với nhiều tên gọi khác như \"Thành phố sương mù\", \"Thành phố ngàn thông\", \"Thành phố ngàn hoa\", \"Xứ hoa Anh Đào\", \"Bức tranh Paris giữa lòng núi rừng\",...",
+      "en": "Thanks to its mild climate, beautiful natural landscape, and rich architectural heritage, Đà Lạt is also known by many other names, such as “City of Mist,” “City of a Thousand Pines,” “City of a Thousand Flowers,” “Land of Cherry Blossoms,” “A Painting of Paris in the Heart of the Mountains and Forests,”...",
+      "vi_sentences": [
+        "Nhờ khí hậu ôn hòa, cảnh quan thiên nhiên tươi đẹp và di sản kiến trúc phong phú, Đà Lạt còn được biết đến với nhiều tên gọi khác như \"Thành phố sương mù\", \"Thành phố ngàn thông\", \"Thành phố ngàn hoa\", \"Xứ hoa Anh Đào\", \"Bức tranh Paris giữa lòng núi rừng\",..."
+      ],
+      "en_sentences": [
+        "Thanks to its mild climate, beautiful natural landscape, and rich architectural heritage, Đà Lạt is also known by many other names, such as “City of Mist,” “City of a Thousand Pines,” “City of a Thousand Flowers,” “Land of Cherry Blossoms,” “A Painting of Paris in the Heart of the Mountains and Forests,”..."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 9,
+      "chapter_name": "Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0052",
+      "vi": "Hồ Dầu Tiếng là một hồ nước nhân tạo nằm trên địa bàn ba tỉnh thành Tây Ninh, Thành phố Hồ Chí Minh và thành phố Đồng Nai thuộc vùng Đông Nam Bộ, Việt Nam. Hồ được hình thành do việc chặn dòng thượng nguồn sông Sài Gòn, đây hiện là hồ thủy lợi lớn nhất Việt Nam và Đông Nam Á. Hồ được khởi công vào năm 1981 sau khi công tác khảo sát bắt đầu được thực hiện từ năm 1976.",
+      "en": "Dầu Tiếng Lake is an artificial lake lying within three provincial-level units, Tây Ninh, Hồ Chí Minh City, and the city of Đồng Nai, in the Southeast region of Việt Nam. The lake was formed by damming the upper reaches of the Sài Gòn River; it is now the largest irrigation reservoir in Việt Nam and Southeast Asia. Construction of the lake began in 1981, after survey work had begun in 1976.",
+      "vi_sentences": [
+        "Hồ Dầu Tiếng là một hồ nước nhân tạo nằm trên địa bàn ba tỉnh thành Tây Ninh, Thành phố Hồ Chí Minh và thành phố Đồng Nai thuộc vùng Đông Nam Bộ, Việt Nam.",
+        "Hồ được hình thành do việc chặn dòng thượng nguồn sông Sài Gòn, đây hiện là hồ thủy lợi lớn nhất Việt Nam và Đông Nam Á.",
+        "Hồ được khởi công vào năm 1981 sau khi công tác khảo sát bắt đầu được thực hiện từ năm 1976."
+      ],
+      "en_sentences": [
+        "Dầu Tiếng Lake is an artificial lake lying within three provincial-level units, Tây Ninh, Hồ Chí Minh City, and the city of Đồng Nai, in the Southeast region of Việt Nam.",
+        "The lake was formed by damming the upper reaches of the Sài Gòn River; it is now the largest irrigation reservoir in Việt Nam and Southeast Asia.",
+        "Construction of the lake began in 1981, after survey work had begun in 1976."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 10,
+      "chapter_name": "Hồ Dầu Tiếng"
+    },
+    {
+      "id": "wikipediavibest-0053",
+      "vi": "Dự án xây dựng hồ Dầu Tiếng có tổng chi phí hơn 100 triệu USD, được triển khai sau khi chính phủ Việt Nam vay vốn từ Ngân hàng Thế giới khiến đây trở thành công trình đầu tiên tại Việt Nam được xây dựng bằng USD kể từ khi đất nước thống nhất. Trước khi thi công, hồ đã gây ra nhiều tranh cãi từ phía lãnh đạo tỉnh Tây Ninh trong việc lựa chọn tên hồ cũng như khả năng thành công của dự án.",
+      "en": "The project to build Dầu Tiếng Lake had a total cost of more than 100 million USD and was carried out after the government of Việt Nam borrowed from the World Bank, which made it the first project in Việt Nam built with USD since the country’s reunification. Before construction, the lake caused much controversy among the leaders of Tây Ninh province over the choice of the lake’s name as well as the project’s chances of success.",
+      "vi_sentences": [
+        "Dự án xây dựng hồ Dầu Tiếng có tổng chi phí hơn 100 triệu USD, được triển khai sau khi chính phủ Việt Nam vay vốn từ Ngân hàng Thế giới khiến đây trở thành công trình đầu tiên tại Việt Nam được xây dựng bằng USD kể từ khi đất nước thống nhất.",
+        "Trước khi thi công, hồ đã gây ra nhiều tranh cãi từ phía lãnh đạo tỉnh Tây Ninh trong việc lựa chọn tên hồ cũng như khả năng thành công của dự án."
+      ],
+      "en_sentences": [
+        "The project to build Dầu Tiếng Lake had a total cost of more than 100 million USD and was carried out after the government of Việt Nam borrowed from the World Bank, which made it the first project in Việt Nam built with USD since the country’s reunification.",
+        "Before construction, the lake caused much controversy among the leaders of Tây Ninh province over the choice of the lake’s name as well as the project’s chances of success."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 10,
+      "chapter_name": "Hồ Dầu Tiếng"
+    },
+    {
+      "id": "wikipediavibest-0054",
+      "vi": "Tuy nhiên, hồ vẫn được vận động xây dựng. Từ năm 2017, hồ Dầu Tiếng trở thành công trình liên quan đến an ninh quốc gia do lo ngại rằng việc vỡ hồ sẽ gây ảnh hưởng nghiêm trọng đến khu vực Thành phố Hồ Chí Minh. Đến năm 2022, Hồ Dầu Tiếng chịu sự quản lý của Công ty Trách nhiệm hữu hạn Một thành viên Khai thác thủy lợi Miền Nam trực thuộc Bộ Nông nghiệp và Phát triển Nông thôn (Bộ NN&PTNT).",
+      "en": "Nevertheless, the campaign to build the lake went on. From 2017, Dầu Tiếng Lake became a project related to national security, owing to concerns that a breach of the lake would seriously affect the Hồ Chí Minh City area. By 2022, Dầu Tiếng Lake came under the management of the Southern Irrigation Exploitation One-Member Limited Liability Company, under the Ministry of Agriculture and Rural Development (Bộ NN&PTNT).",
+      "vi_sentences": [
+        "Tuy nhiên, hồ vẫn được vận động xây dựng.",
+        "Từ năm 2017, hồ Dầu Tiếng trở thành công trình liên quan đến an ninh quốc gia do lo ngại rằng việc vỡ hồ sẽ gây ảnh hưởng nghiêm trọng đến khu vực Thành phố Hồ Chí Minh.",
+        "Đến năm 2022, Hồ Dầu Tiếng chịu sự quản lý của Công ty Trách nhiệm hữu hạn Một thành viên Khai thác thủy lợi Miền Nam trực thuộc Bộ Nông nghiệp và Phát triển Nông thôn (Bộ NN&PTNT)."
+      ],
+      "en_sentences": [
+        "Nevertheless, the campaign to build the lake went on.",
+        "From 2017, Dầu Tiếng Lake became a project related to national security, owing to concerns that a breach of the lake would seriously affect the Hồ Chí Minh City area.",
+        "By 2022, Dầu Tiếng Lake came under the management of the Southern Irrigation Exploitation One-Member Limited Liability Company, under the Ministry of Agriculture and Rural Development (Bộ NN&PTNT)."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 10,
+      "chapter_name": "Hồ Dầu Tiếng"
+    },
+    {
+      "id": "wikipediavibest-0055",
+      "vi": "Năm 2005, cùng với núi Bà Đen, hồ Dầu Tiếng đã được lựa chọn xuất hiện ở phần trung tâm của biểu trưng tỉnh Tây Ninh.",
+      "en": "In 2005, together with Bà Đen Mountain, Dầu Tiếng Lake was chosen to appear in the central part of the emblem of Tây Ninh province.",
+      "vi_sentences": [
+        "Năm 2005, cùng với núi Bà Đen, hồ Dầu Tiếng đã được lựa chọn xuất hiện ở phần trung tâm của biểu trưng tỉnh Tây Ninh."
+      ],
+      "en_sentences": [
+        "In 2005, together with Bà Đen Mountain, Dầu Tiếng Lake was chosen to appear in the central part of the emblem of Tây Ninh province."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 10,
+      "chapter_name": "Hồ Dầu Tiếng"
+    },
+    {
+      "id": "wikipediavibest-0068",
+      "vi": "Opera Việt Nam đã xuất hiện từ cuối thế kỷ 19 và đầu thế kỷ 20 nhưng sự hình thành và phát triển của thanh nhạc Việt Nam nói chung và opera nói riêng mới chỉ bắt đầu từ nửa sau thế kỷ 20. Trải qua nhiều năm kể từ lúc du nhập vào Việt Nam, nghệ thuật opera đã đạt được một số thành tựu nhất định.",
+      "en": "Opera in Việt Nam appeared from the late 19th and early 20th centuries, but the formation and development of Vietnamese vocal music in general, and of opera in particular, began only in the second half of the 20th century. Over the many years since it was introduced into Việt Nam, the art of opera has achieved certain accomplishments.",
+      "vi_sentences": [
+        "Opera Việt Nam đã xuất hiện từ cuối thế kỷ 19 và đầu thế kỷ 20 nhưng sự hình thành và phát triển của thanh nhạc Việt Nam nói chung và opera nói riêng mới chỉ bắt đầu từ nửa sau thế kỷ 20.",
+        "Trải qua nhiều năm kể từ lúc du nhập vào Việt Nam, nghệ thuật opera đã đạt được một số thành tựu nhất định."
+      ],
+      "en_sentences": [
+        "Opera in Việt Nam appeared from the late 19th and early 20th centuries, but the formation and development of Vietnamese vocal music in general, and of opera in particular, began only in the second half of the 20th century.",
+        "Over the many years since it was introduced into Việt Nam, the art of opera has achieved certain accomplishments."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 11,
+      "chapter_name": "Opera Việt Nam"
+    },
+    {
+      "id": "wikipediavibest-0069",
+      "vi": "Trong 2 cuộc chiến tranh lớn mà Việt Nam trải qua, tại miền Bắc dưới chế độ xã hội chủ nghĩa, nhiều vở opera mang nội dung tinh thần cách mạng và kháng chiến được sáng tác, dàn dựng và biểu diễn bên cạnh những vở opera nổi tiếng trên thế giới.",
+      "en": "During the 2 great wars that Việt Nam went through, in the North under the socialist regime, many operas with content carrying the spirit of revolution and resistance were composed, staged, and performed alongside world-famous operas.",
+      "vi_sentences": [
+        "Trong 2 cuộc chiến tranh lớn mà Việt Nam trải qua, tại miền Bắc dưới chế độ xã hội chủ nghĩa, nhiều vở opera mang nội dung tinh thần cách mạng và kháng chiến được sáng tác, dàn dựng và biểu diễn bên cạnh những vở opera nổi tiếng trên thế giới."
+      ],
+      "en_sentences": [
+        "During the 2 great wars that Việt Nam went through, in the North under the socialist regime, many operas with content carrying the spirit of revolution and resistance were composed, staged, and performed alongside world-famous operas."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 11,
+      "chapter_name": "Opera Việt Nam"
+    },
+    {
+      "id": "wikipediavibest-0070",
+      "vi": "Đội ngũ nghệ sĩ và giảng viên dần được hình thành cho việc đào tạo thanh nhạc chuyên nghiệp. Tại miền Nam dưới chính quyền Việt Nam Cộng hòa, sự xuất hiện của opera đã được ghi nhận trong chương trình đào tạo giảng dạy cùng nỗ lực truyền bá và sáng tác opera từ miền Bắc.",
+      "en": "A body of artists and teachers was gradually formed for professional training in vocal music. In the South under the government of the Republic of Việt Nam, the presence of opera was recorded in the training and teaching curriculum, along with efforts to spread and compose opera from the North.",
+      "vi_sentences": [
+        "Đội ngũ nghệ sĩ và giảng viên dần được hình thành cho việc đào tạo thanh nhạc chuyên nghiệp.",
+        "Tại miền Nam dưới chính quyền Việt Nam Cộng hòa, sự xuất hiện của opera đã được ghi nhận trong chương trình đào tạo giảng dạy cùng nỗ lực truyền bá và sáng tác opera từ miền Bắc."
+      ],
+      "en_sentences": [
+        "A body of artists and teachers was gradually formed for professional training in vocal music.",
+        "In the South under the government of the Republic of Việt Nam, the presence of opera was recorded in the training and teaching curriculum, along with efforts to spread and compose opera from the North."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 11,
+      "chapter_name": "Opera Việt Nam"
+    },
+    {
+      "id": "wikipediavibest-0071",
+      "vi": "Đến thời kì hiện đại của thế kỷ 21, opera tại Việt Nam vẫn gặp nhiều vướng mắc và vấn đề trong việc phát triển từ sáng tác, dàn dựng, biểu diễn đến giảng dạy. Việc quan tâm đầu tư cho loại hình nghệ thuật này vẫn chưa được chú tâm.",
+      "en": "In the modern period of the 21st century, opera in Việt Nam still meets many obstacles and problems in its development, from composition, staging, and performance to teaching. Investment in this art form has still not been given attention.",
+      "vi_sentences": [
+        "Đến thời kì hiện đại của thế kỷ 21, opera tại Việt Nam vẫn gặp nhiều vướng mắc và vấn đề trong việc phát triển từ sáng tác, dàn dựng, biểu diễn đến giảng dạy.",
+        "Việc quan tâm đầu tư cho loại hình nghệ thuật này vẫn chưa được chú tâm."
+      ],
+      "en_sentences": [
+        "In the modern period of the 21st century, opera in Việt Nam still meets many obstacles and problems in its development, from composition, staging, and performance to teaching.",
+        "Investment in this art form has still not been given attention."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 11,
+      "chapter_name": "Opera Việt Nam"
+    },
+    {
+      "id": "wikipediavibest-0072",
+      "vi": "Thể chất của người Việt Nam đối với opera đơn thuần không thể đáp ứng được, cũng như việc opera không thể đứng vững trước thị trường nhạc nhẹ, hay khó khăn về chi phí dàn dựng và sáng tác để công diễn một vở opera cũng là những vấn đề đáng chú ý để phát triển hơn nữa nền nghệ thuật opera của nước này.",
+      "en": "The physique of Vietnamese people, which simply cannot meet the demands of opera, as well as opera’s inability to hold its ground against the light-music market, or the difficulty of the costs of staging and composing in order to give a public performance of an opera, are also problems worth noting for developing the country’s art of opera further.",
+      "vi_sentences": [
+        "Thể chất của người Việt Nam đối với opera đơn thuần không thể đáp ứng được, cũng như việc opera không thể đứng vững trước thị trường nhạc nhẹ, hay khó khăn về chi phí dàn dựng và sáng tác để công diễn một vở opera cũng là những vấn đề đáng chú ý để phát triển hơn nữa nền nghệ thuật opera của nước này."
+      ],
+      "en_sentences": [
+        "The physique of Vietnamese people, which simply cannot meet the demands of opera, as well as opera’s inability to hold its ground against the light-music market, or the difficulty of the costs of staging and composing in order to give a public performance of an opera, are also problems worth noting for developing the country’s art of opera further."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 11,
+      "chapter_name": "Opera Việt Nam"
+    },
+    {
+      "id": "wikipediavibest-0073",
+      "vi": "Thành phố Đà Lạt được ghi nhận hình thành từ năm 1893, thời điểm bác sĩ Alexandre Yersin lần đầu tiên đặt chân đến cao nguyên Lâm Viên. Mặc dù vậy, trước thời kỳ này đã có nhiều nhà thám hiểm khác từng tới Lâm Viên, vùng đất này vốn là nơi cư trú của những cư dân người Lạch. Năm 1897, Toàn quyền Paul Doumer quyết định tìm kiếm một địa điểm để xây dựng trạm nghỉ dưỡng dành cho công chức và binh lính Pháp ở Đông Dương.",
+      "en": "Đà Lạt City is recorded as having taken shape from 1893, when Dr. Alexandre Yersin first set foot on the Lâm Viên Plateau. Even so, many other explorers had come to Lâm Viên before this time; the land had long been the home of the Lạch people. In 1897, Governor-General Paul Doumer decided to look for a site on which to build a resort station for French civil servants and soldiers in Indochina.",
+      "vi_sentences": [
+        "Thành phố Đà Lạt được ghi nhận hình thành từ năm 1893, thời điểm bác sĩ Alexandre Yersin lần đầu tiên đặt chân đến cao nguyên Lâm Viên.",
+        "Mặc dù vậy, trước thời kỳ này đã có nhiều nhà thám hiểm khác từng tới Lâm Viên, vùng đất này vốn là nơi cư trú của những cư dân người Lạch.",
+        "Năm 1897, Toàn quyền Paul Doumer quyết định tìm kiếm một địa điểm để xây dựng trạm nghỉ dưỡng dành cho công chức và binh lính Pháp ở Đông Dương."
+      ],
+      "en_sentences": [
+        "Đà Lạt City is recorded as having taken shape from 1893, when Dr. Alexandre Yersin first set foot on the Lâm Viên Plateau.",
+        "Even so, many other explorers had come to Lâm Viên before this time; the land had long been the home of the Lạch people.",
+        "In 1897, Governor-General Paul Doumer decided to look for a site on which to build a resort station for French civil servants and soldiers in Indochina."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 12,
+      "chapter_name": "Lịch sử Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0074",
+      "vi": "Nhận được thư riêng của Paul Doumer, Alexandre Yersin đã đề nghị chọn cao nguyên Lâm Viên, nơi có khí hậu tương tự như vùng ôn đới châu Âu. Cuối tháng 3 năm 1899, đích thân Toàn quyền Paul Doumer cùng bác sĩ Yersin đã đến cao nguyên Lâm Viên để khảo sát và quyết định triển khai thực hiện dự định ban đầu.",
+      "en": "On receiving a private letter from Paul Doumer, Alexandre Yersin proposed choosing the Lâm Viên Plateau, a place with a climate similar to that of Europe’s temperate zone. At the end of March 1899, Governor-General Paul Doumer himself, together with Dr. Yersin, came to the Lâm Viên Plateau to survey it and to decide on carrying out the original plan.",
+      "vi_sentences": [
+        "Nhận được thư riêng của Paul Doumer, Alexandre Yersin đã đề nghị chọn cao nguyên Lâm Viên, nơi có khí hậu tương tự như vùng ôn đới châu Âu.",
+        "Cuối tháng 3 năm 1899, đích thân Toàn quyền Paul Doumer cùng bác sĩ Yersin đã đến cao nguyên Lâm Viên để khảo sát và quyết định triển khai thực hiện dự định ban đầu."
+      ],
+      "en_sentences": [
+        "On receiving a private letter from Paul Doumer, Alexandre Yersin proposed choosing the Lâm Viên Plateau, a place with a climate similar to that of Europe’s temperate zone.",
+        "At the end of March 1899, Governor-General Paul Doumer himself, together with Dr. Yersin, came to the Lâm Viên Plateau to survey it and to decide on carrying out the original plan."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 12,
+      "chapter_name": "Lịch sử Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0075",
+      "vi": "Dự án xây dựng thành phố bị gián đoạn vào năm 1902 khi Toàn quyền Paul Doumer trở về Pháp, mang theo cả ý tưởng về một thành phố trên cao nguyên. Phải hơn 10 năm sau, khi Chiến tranh thế giới thứ nhất bùng nổ, nhiều người Pháp không thể trở về châu Âu trong những kỳ nghỉ, Đà Lạt mới lại được nhớ đến.",
+      "en": "The project to build the city was interrupted in 1902 when Governor-General Paul Doumer returned to France, taking with him the idea of a city on the plateau as well. Only more than 10 years later, when World War I broke out and many French people could not return to Europe for their holidays, was Đà Lạt remembered again.",
+      "vi_sentences": [
+        "Dự án xây dựng thành phố bị gián đoạn vào năm 1902 khi Toàn quyền Paul Doumer trở về Pháp, mang theo cả ý tưởng về một thành phố trên cao nguyên.",
+        "Phải hơn 10 năm sau, khi Chiến tranh thế giới thứ nhất bùng nổ, nhiều người Pháp không thể trở về châu Âu trong những kỳ nghỉ, Đà Lạt mới lại được nhớ đến."
+      ],
+      "en_sentences": [
+        "The project to build the city was interrupted in 1902 when Governor-General Paul Doumer returned to France, taking with him the idea of a city on the plateau as well.",
+        "Only more than 10 years later, when World War I broke out and many French people could not return to Europe for their holidays, was Đà Lạt remembered again."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 12,
+      "chapter_name": "Lịch sử Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0076",
+      "vi": "Từ giữa thập niên 1910, công cuộc kiến thiết thành phố thực sự bắt đầu và ranh giới của Đà Lạt cũng được xác định về mặt pháp lý khi Hội đồng nhiếp chính triều đình Huế thông báo Dụ thành lập thị tứ Đà Lạt ngày 20 tháng 4 năm 1916.",
+      "en": "From the mid-1910s, the work of building the city truly began, and Đà Lạt’s boundaries were also defined in law when the regency council of the Huế court announced the edict founding the township of Đà Lạt on April 20, 1916.",
+      "vi_sentences": [
+        "Từ giữa thập niên 1910, công cuộc kiến thiết thành phố thực sự bắt đầu và ranh giới của Đà Lạt cũng được xác định về mặt pháp lý khi Hội đồng nhiếp chính triều đình Huế thông báo Dụ thành lập thị tứ Đà Lạt ngày 20 tháng 4 năm 1916."
+      ],
+      "en_sentences": [
+        "From the mid-1910s, the work of building the city truly began, and Đà Lạt’s boundaries were also defined in law when the regency council of the Huế court announced the edict founding the township of Đà Lạt on April 20, 1916."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 12,
+      "chapter_name": "Lịch sử Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0077",
+      "vi": "Trong vòng 30 năm, nhờ những bản quy hoạch của các kiến trúc sư Ernest Hébrard và Jacques Lagisquet, một thành phố xinh đẹp với những biệt thự, công sở, trường học, khách sạn... đã hình thành. Vào năm 1945, Đà Lạt đã là một đô thị hơn 25 ngàn dân, giữ vai trò một trung tâm giáo dục quan trọng và một thành phố du lịch hấp dẫn.",
+      "en": "Within 30 years, thanks to the plans of the architects Ernest Hébrard and Jacques Lagisquet, a beautiful city with villas, government offices, schools, hotels... had taken shape. In 1945, Đà Lạt was already an urban area of more than 25,000 inhabitants, playing the role of an important educational center and an attractive tourist city.",
+      "vi_sentences": [
+        "Trong vòng 30 năm, nhờ những bản quy hoạch của các kiến trúc sư Ernest Hébrard và Jacques Lagisquet, một thành phố xinh đẹp với những biệt thự, công sở, trường học, khách sạn... đã hình thành.",
+        "Vào năm 1945, Đà Lạt đã là một đô thị hơn 25 ngàn dân, giữ vai trò một trung tâm giáo dục quan trọng và một thành phố du lịch hấp dẫn."
+      ],
+      "en_sentences": [
+        "Within 30 years, thanks to the plans of the architects Ernest Hébrard and Jacques Lagisquet, a beautiful city with villas, government offices, schools, hotels... had taken shape.",
+        "In 1945, Đà Lạt was already an urban area of more than 25,000 inhabitants, playing the role of an important educational center and an attractive tourist city."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 12,
+      "chapter_name": "Lịch sử Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0078",
+      "vi": "Trong giai đoạn đầu của cuộc chiến tranh Việt Nam, Đà Lạt được chính quyền Đệ Nhất Cộng hòa quy hoạch phát triển tương đối quy mô, nhiều trường học, trung tâm văn hóa và các công trình kiến trúc tiếp tục xuất hiện. Nhưng kể từ năm 1964, khi tình hình chính trị miền Nam Việt Nam không ổn định và cuộc chiến tranh ngày càng khốc liệt, Đà Lạt cũng chịu nhiều biến động và không còn phát triển như giai đoạn trước đó.",
+      "en": "In the early stage of the Việt Nam War, Đà Lạt was planned for development on a relatively large scale by the First Republic’s government, and many schools, cultural centers, and architectural works continued to appear. But from 1964, as the political situation in South Việt Nam became unstable and the war grew ever fiercer, Đà Lạt too underwent many upheavals and no longer developed as it had in the preceding period.",
+      "vi_sentences": [
+        "Trong giai đoạn đầu của cuộc chiến tranh Việt Nam, Đà Lạt được chính quyền Đệ Nhất Cộng hòa quy hoạch phát triển tương đối quy mô, nhiều trường học, trung tâm văn hóa và các công trình kiến trúc tiếp tục xuất hiện.",
+        "Nhưng kể từ năm 1964, khi tình hình chính trị miền Nam Việt Nam không ổn định và cuộc chiến tranh ngày càng khốc liệt, Đà Lạt cũng chịu nhiều biến động và không còn phát triển như giai đoạn trước đó."
+      ],
+      "en_sentences": [
+        "In the early stage of the Việt Nam War, Đà Lạt was planned for development on a relatively large scale by the First Republic’s government, and many schools, cultural centers, and architectural works continued to appear.",
+        "But from 1964, as the political situation in South Việt Nam became unstable and the war grew ever fiercer, Đà Lạt too underwent many upheavals and no longer developed as it had in the preceding period."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 12,
+      "chapter_name": "Lịch sử Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0079",
+      "vi": "Sau năm 1975, giống như nhiều đô thị khác thời kỳ đầu sau chiến tranh, Đà Lạt bước vào một giai đoạn khó khăn. Nhưng từ cuối thập niên 1980, cùng với sự phát triển của nền kinh tế Việt Nam, thành phố Đà Lạt cũng dần hồi sinh, cơ sở hạ tầng đô thị tiếp tục được xây dựng, nâng cấp.",
+      "en": "After 1975, like many other urban areas in the early postwar period, Đà Lạt entered a difficult stage. But from the late 1980s, along with the development of Việt Nam’s economy, the city of Đà Lạt also gradually revived, and its urban infrastructure continued to be built and upgraded.",
+      "vi_sentences": [
+        "Sau năm 1975, giống như nhiều đô thị khác thời kỳ đầu sau chiến tranh, Đà Lạt bước vào một giai đoạn khó khăn.",
+        "Nhưng từ cuối thập niên 1980, cùng với sự phát triển của nền kinh tế Việt Nam, thành phố Đà Lạt cũng dần hồi sinh, cơ sở hạ tầng đô thị tiếp tục được xây dựng, nâng cấp."
+      ],
+      "en_sentences": [
+        "After 1975, like many other urban areas in the early postwar period, Đà Lạt entered a difficult stage.",
+        "But from the late 1980s, along with the development of Việt Nam’s economy, the city of Đà Lạt also gradually revived, and its urban infrastructure continued to be built and upgraded."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 12,
+      "chapter_name": "Lịch sử Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0080",
+      "vi": "Năm 2009, Đà Lạt được Thủ tướng Chính phủ quyết định công nhận là đô thị loại I, tiếp tục giữ vai trò một thành phố quan trọng của vùng Tây Nguyên.",
+      "en": "In 2009, Đà Lạt was recognized by decision of the Prime Minister as a class I urban area, continuing to play the role of an important city of the Central Highlands region.",
+      "vi_sentences": [
+        "Năm 2009, Đà Lạt được Thủ tướng Chính phủ quyết định công nhận là đô thị loại I, tiếp tục giữ vai trò một thành phố quan trọng của vùng Tây Nguyên."
+      ],
+      "en_sentences": [
+        "In 2009, Đà Lạt was recognized by decision of the Prime Minister as a class I urban area, continuing to play the role of an important city of the Central Highlands region."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 12,
+      "chapter_name": "Lịch sử Đà Lạt"
+    },
+    {
+      "id": "wikipediavibest-0094",
+      "vi": "Dòng máu anh hùng (tựa tiếng Anh: The Rebel) là một bộ phim điện ảnh hành động võ thuật Việt Nam năm 2006 do Chánh Phương Film và Cinema Pictures hợp tác sản xuất.",
+      "en": "Dòng máu anh hùng (English title: The Rebel) is a 2006 Vietnamese martial-arts action feature film co-produced by Chánh Phương Film and Cinema Pictures.",
+      "vi_sentences": [
+        "Dòng máu anh hùng (tựa tiếng Anh: The Rebel) là một bộ phim điện ảnh hành động võ thuật Việt Nam năm 2006 do Chánh Phương Film và Cinema Pictures hợp tác sản xuất."
+      ],
+      "en_sentences": [
+        "Dòng máu anh hùng (English title: The Rebel) is a 2006 Vietnamese martial-arts action feature film co-produced by Chánh Phương Film and Cinema Pictures."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 13,
+      "chapter_name": "Dòng máu anh hùng"
+    },
+    {
+      "id": "wikipediavibest-0095",
+      "vi": "Phim do Charlie Nguyễn làm đạo diễn, được chính anh và Johnny Trí Nguyễn viết kịch bản, cùng với sự tham gia diễn xuất của Johnny Trí Nguyễn, Ngô Thanh Vân, Dustin Nguyễn và Nguyễn Chánh Tín. Phim kể về một sĩ quan mật thám và cô con gái của thủ lĩnh nghĩa quân trong bối cảnh cuộc khởi nghĩa chống Pháp vào thập niên 1920.",
+      "en": "The film was directed by Charlie Nguyễn and written by him and Johnny Trí Nguyễn, with a cast including Johnny Trí Nguyễn, Ngô Thanh Vân, Dustin Nguyễn, and Nguyễn Chánh Tín. It tells the story of a secret-police officer and the daughter of the insurgents’ leader against the backdrop of the uprising against the French in the 1920s.",
+      "vi_sentences": [
+        "Phim do Charlie Nguyễn làm đạo diễn, được chính anh và Johnny Trí Nguyễn viết kịch bản, cùng với sự tham gia diễn xuất của Johnny Trí Nguyễn, Ngô Thanh Vân, Dustin Nguyễn và Nguyễn Chánh Tín.",
+        "Phim kể về một sĩ quan mật thám và cô con gái của thủ lĩnh nghĩa quân trong bối cảnh cuộc khởi nghĩa chống Pháp vào thập niên 1920."
+      ],
+      "en_sentences": [
+        "The film was directed by Charlie Nguyễn and written by him and Johnny Trí Nguyễn, with a cast including Johnny Trí Nguyễn, Ngô Thanh Vân, Dustin Nguyễn, and Nguyễn Chánh Tín.",
+        "It tells the story of a secret-police officer and the daughter of the insurgents’ leader against the backdrop of the uprising against the French in the 1920s."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        1
+      ],
+      "chapter_number": 13,
+      "chapter_name": "Dòng máu anh hùng"
+    },
+    {
+      "id": "wikipediavibest-0096",
+      "vi": "Anh em Charlie Nguyễn phát triển kịch bản Dòng máu anh hùng từ năm 2005, với mong muốn thực hiện một bộ phim về lịch sử quê nhà, lấy cảm hứng từ những câu chuyện của ông nội lúc tham gia chống Pháp và xuất thân tầng lớp người Mỹ gốc Việt. Ngô Thanh Vân nhận vai vào tháng 11 năm 2005 và luyện tập cùng đoàn làm phim trong 2 tháng.",
+      "en": "Charlie Nguyễn and his brother developed the screenplay of Dòng máu anh hùng from 2005, wishing to make a film about the history of their homeland, inspired by their paternal grandfather’s stories of the time he took part in the fight against the French and by their background as Vietnamese Americans. Ngô Thanh Vân took the role in November 2005 and trained with the film crew for 2 months.",
+      "vi_sentences": [
+        "Anh em Charlie Nguyễn phát triển kịch bản Dòng máu anh hùng từ năm 2005, với mong muốn thực hiện một bộ phim về lịch sử quê nhà, lấy cảm hứng từ những câu chuyện của ông nội lúc tham gia chống Pháp và xuất thân tầng lớp người Mỹ gốc Việt.",
+        "Ngô Thanh Vân nhận vai vào tháng 11 năm 2005 và luyện tập cùng đoàn làm phim trong 2 tháng."
+      ],
+      "en_sentences": [
+        "Charlie Nguyễn and his brother developed the screenplay of Dòng máu anh hùng from 2005, wishing to make a film about the history of their homeland, inspired by their paternal grandfather’s stories of the time he took part in the fight against the French and by their background as Vietnamese Americans.",
+        "Ngô Thanh Vân took the role in November 2005 and trained with the film crew for 2 months."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 13,
+      "chapter_name": "Dòng máu anh hùng"
+    },
+    {
+      "id": "wikipediavibest-0097",
+      "vi": "Toàn bộ cuốn phim ghi hình tại Việt Nam, kéo dài đến tháng 5 năm 2006; quá trình dựng phim tại Thái Lan cũng được thực hiện song song khi quay hình. Kinh phí của phim đạt 1,5–1,6 triệu đô-la Mỹ, con số đầu tư lớn nhất điện ảnh trong nước lúc bấy giờ. Phim được hãng The Weinstein Company mua lại để phân phối trên toàn thế giới.",
+      "en": "The whole film was shot in Việt Nam, with filming lasting until May 2006; editing, done in Thailand, was carried out in parallel with the shooting. The film’s budget reached 1.5–1.6 million US dollars, the largest investment in the country’s cinema at the time. The film was acquired by The Weinstein Company for distribution worldwide.",
+      "vi_sentences": [
+        "Toàn bộ cuốn phim ghi hình tại Việt Nam, kéo dài đến tháng 5 năm 2006; quá trình dựng phim tại Thái Lan cũng được thực hiện song song khi quay hình.",
+        "Kinh phí của phim đạt 1,5–1,6 triệu đô-la Mỹ, con số đầu tư lớn nhất điện ảnh trong nước lúc bấy giờ.",
+        "Phim được hãng The Weinstein Company mua lại để phân phối trên toàn thế giới."
+      ],
+      "en_sentences": [
+        "The whole film was shot in Việt Nam, with filming lasting until May 2006; editing, done in Thailand, was carried out in parallel with the shooting.",
+        "The film’s budget reached 1.5–1.6 million US dollars, the largest investment in the country’s cinema at the time.",
+        "The film was acquired by The Weinstein Company for distribution worldwide."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        2
+      ],
+      "chapter_number": 13,
+      "chapter_name": "Dòng máu anh hùng"
+    },
+    {
+      "id": "wikipediavibest-0098",
+      "vi": "Phim công chiếu tại Đại hội Điện ảnh Việt Nam quốc tế lần thứ ba vào ngày 12 tháng 4 năm 2007 và phát hành ở Việt Nam vào ngày 27 tháng 4 năm 2007. Phim lập kỷ lục phòng vé trong nước, với doanh thu ước tính 10 tỷ đồng, dù không thể thu hồi lại vốn sản xuất.",
+      "en": "The film premiered at the third Việt Nam International Film Congress on April 12, 2007, and was released in Việt Nam on April 27, 2007. The film set a domestic box-office record, with takings estimated at 10 billion đồng, although it could not recoup its production costs.",
+      "vi_sentences": [
+        "Phim công chiếu tại Đại hội Điện ảnh Việt Nam quốc tế lần thứ ba vào ngày 12 tháng 4 năm 2007 và phát hành ở Việt Nam vào ngày 27 tháng 4 năm 2007.",
+        "Phim lập kỷ lục phòng vé trong nước, với doanh thu ước tính 10 tỷ đồng, dù không thể thu hồi lại vốn sản xuất."
+      ],
+      "en_sentences": [
+        "The film premiered at the third Việt Nam International Film Congress on April 12, 2007, and was released in Việt Nam on April 27, 2007.",
+        "The film set a domestic box-office record, with takings estimated at 10 billion đồng, although it could not recoup its production costs."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 13,
+      "chapter_name": "Dòng máu anh hùng"
+    },
+    {
+      "id": "wikipediavibest-0099",
+      "vi": "Dòng máu anh hùng được xem là điểm sáng của điện ảnh Việt thời kỳ đổi mới, với các đánh giá tích cực về yếu tố dàn dựng và võ thuật, trong khi kịch bản và diễn xuất gặp phải nhiều nhận xét trái chiều. Phim giành giải \"Bông sen Bạc\" tại Liên hoan phim Việt Nam lần thứ 15 và \"Giải thưởng lớn của ban giám khảo\" tại Liên hoan phim Los Angeles châu Á – Thái Bình Dương.",
+      "en": "Dòng máu anh hùng is regarded as a bright spot of Vietnamese cinema in the Đổi Mới period, with positive assessments of its staging and martial arts, while its screenplay and acting met with many mixed reviews. The film won the “Silver Lotus” award at the 15th Việt Nam Film Festival and the “Grand Prize of the Jury” at the Los Angeles Asia – Pacific Film Festival.",
+      "vi_sentences": [
+        "Dòng máu anh hùng được xem là điểm sáng của điện ảnh Việt thời kỳ đổi mới, với các đánh giá tích cực về yếu tố dàn dựng và võ thuật, trong khi kịch bản và diễn xuất gặp phải nhiều nhận xét trái chiều.",
+        "Phim giành giải \"Bông sen Bạc\" tại Liên hoan phim Việt Nam lần thứ 15 và \"Giải thưởng lớn của ban giám khảo\" tại Liên hoan phim Los Angeles châu Á – Thái Bình Dương."
+      ],
+      "en_sentences": [
+        "Dòng máu anh hùng is regarded as a bright spot of Vietnamese cinema in the Đổi Mới period, with positive assessments of its staging and martial arts, while its screenplay and acting met with many mixed reviews.",
+        "The film won the “Silver Lotus” award at the 15th Việt Nam Film Festival and the “Grand Prize of the Jury” at the Los Angeles Asia – Pacific Film Festival."
+      ],
+      "work": "Best of Vietnamese Wikipedia",
+      "paragraphs": [
+        3
+      ],
+      "chapter_number": 13,
+      "chapter_name": "Dòng máu anh hùng"
+    }
+  ]
+}

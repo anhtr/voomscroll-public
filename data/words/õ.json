@@ -1,0 +1,5 @@
+{"schema": 2, "entries": {
+"õ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ",{"vi":"o"}," with the perispomene."]}]}]},
+"õng à õng ẹo": {"notes":[["reduplication of ",{"vi":"õng ẹo"}]],"pos":[{"name":"Adjective","senses":[{"gloss":["girlish, dainty and fussy"],"labels":["somewhat","derogatory","of one's manner"],"examples":[{"vi":"Đàn ông đàn ang mà sao õng ẹo như đàn bà con gái vậy.","en":"You're clearly a man, so why are you acting all fussy and dainty like a girl?"}]}]}]},
+"õng ẹo": {"pos":[{"name":"Adjective","senses":[{"gloss":["girlish, dainty and fussy"],"labels":["somewhat","derogatory","of one's manner"],"examples":[{"vi":"Đàn ông đàn ang mà sao õng ẹo như đàn bà con gái vậy.","en":"You're clearly a man, so why are you acting all fussy and dainty like a girl?"}]}]}]}
+}}

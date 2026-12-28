@@ -1,0 +1,8 @@
+{"schema": 2, "entries": {
+"ù": {"pos":[{"name":"Verb","senses":[{"gloss":["to have tinnitus"]}]},{"name":"Adjective","senses":[{"gloss":["having tinnitus"]}]},{"name":"Adverb","senses":[{"gloss":["swiftly; fast"],"labels":["colloquial"]}]}]},
+"ù tai": {"etymology":[{"vi":"ù"}," + ",{"vi":"tai"},"."],"pos":[{"name":"Adjective","senses":[{"gloss":["having tinnitus"]}]}]},
+"ùa": {"pos":[{"name":"Verb","senses":[{"gloss":["to flow, to rush"]}]}]},
+"ùn": {"pos":[{"name":"Verb","senses":[{"gloss":["to pile up; to heap up; to accumulate"]}]}]},
+"ùn tắc": {"etymology":[{"vi":"ùn"}," + ",{"vi":"tắc"},"."],"pos":[{"name":"Verb","senses":[{"gloss":["to be jammed (with traffic); to be congested"],"labels":["Northern Vietnam","formal"]}]}]},
+"ùn ùn": {"pos":[{"name":"Adverb","senses":[{"gloss":["numerously"],"labels":["somewhat","colloquial"],"examples":[{"vi":"Buổi hòa nhạc chưa bắt đầu mà fan hâm mộ đã ùn ùn kéo đến.","en":"The fans already gathered big even though the concert hasn't even started."}]}]}]}
+}}

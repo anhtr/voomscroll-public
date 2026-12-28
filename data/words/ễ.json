@@ -1,0 +1,5 @@
+{"schema": 2, "entries": {
+"ễ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ",{"vi":"ê"}," with a perispomene for the thanh ngã tone."]}]}]},
+"ễnh": {"pos":[{"name":"Verb","senses":[{"gloss":["to swell"],"labels":["colloquial"]}],"syn":["ềnh"]}]},
+"ễnh ương": {"etymology":["Probably onomatopoeic. Compare Thai อึ่งอ่าง."],"pos":[{"name":"Noun","senses":[{"gloss":["banded bullfrog"]}]}]}
+}}

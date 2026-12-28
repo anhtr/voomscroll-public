@@ -1,0 +1,7 @@
+{"schema": 2, "entries": {
+"ọ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ",{"vi":"o"}," in thanh nặng tone."]}]}]},
+"ọc": {"pos":[{"name":"Verb","senses":[{"gloss":["to vomit, to throw up"]}]}]},
+"ọe": {"pos":[{"name":"Interjection","senses":[{"gloss":["alternative spelling of ",{"vi":"oẹ"}," (“blech; blarg”)"]}]},{"name":"Verb","senses":[{"gloss":["alternative spelling of ",{"vi":"oẹ"}," (“to throw up; to puke; to hurl”)"]}]}]},
+"ọp à ọp ẹp": {"notes":[["reduplication of ",{"vi":"ọp ẹp"}]],"pos":[{"name":"Adjective","senses":[{"gloss":["broken-down, tottering, cranky"]}]}]},
+"ọp ẹp": {"pos":[{"name":"Adjective","senses":[{"gloss":["broken-down, tottering, cranky"]}]}]}
+}}

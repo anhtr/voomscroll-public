@@ -1,0 +1,13 @@
+{"schema": 2, "entries": {
+"óc": {"pos":[{"name":"Noun","etymology":["From Proto-Vietic *c-ʔɔːk, from Proto-Mon-Khmer *ʔuək ~ *huək (“brains”). Cognate with Bahnar 'ngok, Nyaheun tʔɔk and ʔatɔk."],"senses":[{"gloss":["brain (organ)"],"labels":["rather","informal","literary"],"examples":[{"vi":"nhức đầu nhức óc","en":"having a painful headache"}],"syn":["não"]},{"gloss":["brains (as food)"],"examples":[{"vi":"óc heo","en":"pig brain"}]},{"gloss":["a sense (of something)"],"labels":["in compounds"],"examples":[{"vi":"óc hài hước","en":"sense of humor"},{"vi":"óc sáng tạo","en":"creativity"}]}]},{"name":"Verb","senses":[{"gloss":["to call; to name"],"labels":["obsolete"]}]}]},
+"óc chó": {"etymology":[{"vi":"óc"}," + ",{"vi":"chó"},", literally \"dog's brain\"."],"pos":[{"name":"Noun","senses":[{"gloss":["walnut"],"syn":["hồ đào"]}]},{"name":"Adjective","senses":[{"gloss":["stupid, silly, oafish"],"labels":["offensive"],"examples":[{"vi":"Mày là thằng óc chó!","en":"You oaf!"}],"ant":["khôn"]}]}]},
+"ó": {"etymology":["Likely ultimately onomatopoeic. Compare Proto-Vietic *ʔoːʔ (“bird”)."],"pos":[{"name":"Noun","senses":[{"gloss":["buzzard, hawk"]}]}]},
+"ó cá": {"pos":[{"name":"Noun","senses":[{"gloss":["osprey (Pandion haliaetus)"],"syn":["ưng biển"]}]}]},
+"ói": {"etymology":["Inherited from Proto-Vietic *ʔoːlʔ (“to choke while eating”), from Proto-Austroasiatic *ʔoːlʔ ~ *ʔuəl (“to choke; to vomit”). Cognate with Chut [Rục] ʔoːl³, Arem ʔuəlˀ (\"to choke\"), Pacoh oal, Khmer អួល (“to gag; to choke”)."],"pos":[{"name":"Verb","senses":[{"gloss":["to vomit"],"labels":["central Vietnam","southern Vietnam"],"syn":["mửa","nôn"]}]}]},
+"óng": {"pos":[{"name":"Adjective","senses":[{"gloss":["smooth, glossy, silky"],"labels":["usually of hair or fabric"]}]}]},
+"óng ánh": {"etymology":[{"vi":"óng"}," + ",{"vi":"ánh"},"."],"pos":[{"name":"Adjective","senses":[{"gloss":["shining; glittering; sparkling"]}]}]},
+"óng mượt": {"etymology":[{"vi":"óng"}," + ",{"vi":"mượt"},"."],"pos":[{"name":"Adjective","senses":[{"gloss":["glossy; silky"],"labels":["of hair"]}]}]},
+"óp": {"pos":[{"name":"Adjective","senses":[{"gloss":["hollow; deflated; flat"],"syn":["lép"]}]}]},
+"ót": {"pos":[{"name":"Noun","senses":[{"gloss":["nape"],"labels":["Central Vietnam","Southern Vietnam","anatomy"],"syn":["gáy"]}]}]},
+"ót ét": {"etymology":["Onomatopoeic."],"pos":[{"name":"Verb","senses":[{"gloss":["to creak, squeak, grate"],"examples":[{"vi":"cánh cửa ót ét","en":"the door creaks"}]}]}]}
+}}

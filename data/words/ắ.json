@@ -1,0 +1,8 @@
+{"schema": 2, "entries": {
+"ắt": {"pos":[{"name":"Adverb","senses":[{"gloss":["certainly, surely"],"labels":["literary"]}],"syn":["nhất định"]}]},
+"ắng": {"pos":[{"name":"Adjective","senses":[{"gloss":["silent"]}]},{"name":"Verb","senses":[{"gloss":["to go silent"]}]}]},
+"ắc quy": {"etymology":["From French accumulateur électrique (“rechargeable battery”), literally “electric accumulator”. Compare German Akku (“rechargeable battery”)."],"notes":[["also spelled ",{"vi":"ắc-quy"}]],"pos":[{"name":"Noun","senses":[{"gloss":["accumulator (wet-cell storage battery)"],"examples":[{"vi":"Tôi phải thay bình ắc-quy xe của tôi.","en":"I have to replace the battery of my car."}]}]}]},
+"ắc ê": {"etymology":["From French un, deux (one, two)."],"pos":[{"name":"Interjection","senses":[{"gloss":["one two"]}]},{"name":"Noun","senses":[{"gloss":["military drill"]}]}]},
+"ắp": {"pos":[{"name":"Adjective","senses":[{"gloss":["brimful; abundant"],"labels":["chiefly in compounds"]}]}]},
+"ắ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ",{"vi":"ă"}," with the acute accent."]}]}]}
+}}

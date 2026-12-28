@@ -1,0 +1,4 @@
+{"schema": 2, "entries": {
+"ờ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ơ in huyền tone."]}]},{"name":"Particle","senses":[{"gloss":["yeah"],"labels":["colloquial","to an affirmative question"],"examples":[{"vi":"Mày biết làm à? Ờ.","en":"You know how to do it? Uh-huh."}],"syn":["ừ"]},{"gloss":["nope"],"labels":["colloquial","to a negative question"],"examples":[{"vi":"Mày không biết làm à? Ờ.","en":"You don't know how to do it? Nope."}],"syn":["ừ"]}]},{"name":"Interjection","senses":[{"gloss":["uh; er"]}]}]},
+"ờm": {"pos":[{"name":"Interjection","senses":[{"gloss":["um"]}]}]}
+}}

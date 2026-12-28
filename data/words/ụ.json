@@ -1,0 +1,5 @@
+{"schema": 2, "entries": {
+"ụ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ",{"vi":"u"}," in thanh nặng tone."]}]},{"name":"Noun","senses":[{"gloss":["mound"],"examples":[{"vi":"Ụ mối","en":"Termite nest (the part above the ground)"}]}]}]},
+"ụm bò": {"etymology":["Onomatopoeic"],"pos":[{"name":"Interjection","senses":[{"gloss":["moo"],"labels":["onomatopoeia"]}]}]},
+"ụt ịt": {"etymology":["Onomatopoeic."],"pos":[{"name":"Interjection","senses":[{"gloss":["oink oink"],"syn":["ủn ỉn"]}]}]}
+}}

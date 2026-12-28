@@ -1,0 +1,7 @@
+{"schema": 2, "entries": {
+"ập": {"pos":[{"name":"Verb","senses":[{"gloss":["to rush in or down, to suddenly arrive in great quantity"],"examples":[{"vi":"Mưa ập xuống.","en":"It suddenly started pouring."}]}]}]},
+"ậ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ",{"vi":"â"}," with the underdot."]}]}]},
+"ậm ừ": {"pos":[{"name":"Verb","senses":[{"gloss":["to hum and haw"]}]}]},
+"ập ã": {"etymology":["Reduplication of ",{"vi":"ập"},"."],"pos":[{"name":"Adjective","senses":[{"gloss":["to rush in or down with great noise"]}]}]},
+"ậu": {"pos":[{"name":"Noun","senses":[{"gloss":["an official within the ",{"vi":"Mường"},"'s system of bureaucracy (or ",{"vi":"lang đạo"},")"],"labels":["law","historical"],"examples":[{"vi":"Theo lệ Mường ở Hòa Bình cũng như ở Thanh Hóa, Phú Thọ, chức ậu không được cha truyền con nối.","en":"According to Mường customs in Hòa Bình, Thanh Hóa, Phú Thọ, ậu title is not hereditary."}]}]}]}
+}}

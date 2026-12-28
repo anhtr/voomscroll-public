@@ -1,0 +1,5 @@
+{"schema": 2, "entries": {
+"ẵm": {"etymology":["Compare Zhuang aemq."],"pos":[{"name":"Verb","senses":[{"gloss":["to hold an infant"],"labels":["southern Vietnam"],"syn":["bế"]},{"gloss":["to hold something gently in one's arm"],"labels":["southern Vietnam"],"syn":["bồng"]}]}]},
+"ẵm bồng": {"etymology":[{"vi":"ẵm"}," + ",{"vi":"bồng"},"."],"pos":[{"name":"Verb","senses":[{"gloss":["to hold or carry in one's arms"]}]}]},
+"ẵ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ",{"vi":"ă"}," with the perispomene."]}]}]}
+}}

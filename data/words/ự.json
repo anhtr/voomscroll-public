@@ -1,0 +1,5 @@
+{"schema": 2, "entries": {
+"ự": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ",{"vi":"ư"}," in thanh nặng tone."]}]}]},
+"ựa": {"pos":[{"name":"Verb","senses":[{"gloss":["to well up, such as from stomach to mouth"]}]}]},
+"ực": {"pos":[{"name":"Interjection","senses":[{"gloss":["glug; gulp"],"labels":["onomatopoeia"],"examples":[{"vi":"nuốt cái ực","en":"to swallow quickly"}]}]},{"name":"Verb","senses":[{"gloss":["to gulp"],"examples":[{"vi":"Ực đại thuốc đi!","en":"Just swallow the pills already!"}]}]}]}
+}}

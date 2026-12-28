@@ -1,0 +1,4 @@
+{"schema": 2, "entries": {
+"ẹ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ",{"vi":"e"}," with the underdot."]}]},{"name":"Noun","senses":[{"gloss":["étui"],"labels":["archaic"]}]},{"name":"Adjective","senses":[{"gloss":["dirty"],"labels":["Central Vietnam","Southern Vietnam","childish"],"syn":["bẩn","dơ"]}]}]},
+"ẹp": {"etymology":["Possibly a Sino-Vietnamese word from ",{"han":"壓"},". Also compare ",{"vi":"ép"},"."],"pos":[{"name":"Adjective","senses":[{"gloss":["crushed; flattened"],"labels":["colloquial"]}]}]}
+}}

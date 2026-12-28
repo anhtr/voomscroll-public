@@ -1,0 +1,10 @@
+{"schema": 2, "entries": {
+"ồn": {"pos":[{"name":"Adjective","senses":[{"gloss":["loud, noisy"],"examples":[{"vi":"tiếng ồn","en":"noises"},{"vi":"Tụi bây nói chuyện ồn quá.","en":"You guys are too damn loud."}]}]}]},
+"ồ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ô in huyền tone."]}]},{"name":"Verb","senses":[{"gloss":["to rush; to dash; to flow"],"labels":["colloquial"],"syn":["ùa"]}]},{"name":"Interjection","senses":[{"gloss":["oh, wow"]}]}]},
+"ồn ào": {"etymology":[{"vi":"ồn"}," + ",{"vi":"ào"}],"pos":[{"name":"Adjective","senses":[{"gloss":["noisy, rowdy"]}]}]},
+"ồ ồ": {"pos":[{"name":"Adjective","senses":[{"gloss":["cavernous, deep and loud"],"labels":["of a voice"]},{"gloss":["noisy and abundant"],"labels":["of a flow"]}]}]},
+"ồ ạt": {"etymology":["From ",{"vi":"ồ"},"."],"pos":[{"name":"Adjective","senses":[{"gloss":["moving in a storm-like, massive, rapid and disorderly manner"],"syn":["ào ạt"]}]}]},
+"ồm": {"pos":[{"name":"Adjective","senses":[{"gloss":["hoarse; croaky"],"labels":["of one's voice"]}]}]},
+"ồm ồm": {"pos":[{"name":"Adverb","senses":[{"gloss":["hoarse; croaky"],"labels":["of one's voice"]}]}]},
+"ồn ã": {"etymology":["Reduplication of ",{"vi":"ồn"},"."],"pos":[{"name":"Adjective","senses":[{"gloss":["rowdy; uproarious"]}]}]}
+}}

@@ -1,0 +1,6 @@
+{"schema": 2, "entries": {
+"ì": {"pos":[{"name":"Verb","senses":[{"gloss":["to be immovable; to be motionless (despite being pushed etc.)"],"examples":[{"vi":"Đừng có đứng ì ra đó!","en":"Don't just stand there!"}]},{"gloss":["to remain unchanged despite the strong impact externally; to be inert, sluggish, obstinate, stubborn, etc."]}]}]},
+"ì oạp": {"etymology":["Onomatopoeic."],"pos":[{"name":"Adverb","senses":[{"gloss":["imitative of the sound of waves breaking on a hard object"],"labels":["ideophone"],"syn":["oàm oạp","oạp oạp"]}]}]},
+"ì à ì ạch": {"notes":[["reduplication of ",{"vi":"ì ạch"}]],"pos":[{"name":"Adjective","senses":[{"gloss":["labouring; plodding; with difficulty; heavy; difficult"],"labels":["ideophonic"]}]}]},
+"ì ạch": {"pos":[{"name":"Adjective","senses":[{"gloss":["labouring; plodding; with difficulty; heavy; difficult"],"labels":["ideophonic"]}]}]}
+}}

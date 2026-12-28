@@ -1,0 +1,5 @@
+{"schema": 2, "entries": {
+"è": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ",{"vi":"e"}," with the grave accent."]}]},{"name":"Verb","senses":[{"gloss":["to exert oneself; to strain a body part doing something physical; to haul"],"labels":["colloquial"],"examples":[{"vi":"È lưng kéo thuyền đi ngược dòng.","en":"To strain one's back rowing the boat against the current."}]}]}]},
+"è cổ": {"pos":[{"name":"Verb","senses":[{"gloss":["to be forced to do something excruciatingly difficult"]}]}]},
+"èo uột": {"pos":[{"name":"Adjective","senses":[{"gloss":["malnourished, languid, sickly"],"examples":[{"vi":"Cây này trông èo uột nhờ.","en":"This tree looks sick."}]}]}]}
+}}

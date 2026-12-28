@@ -1,0 +1,6 @@
+{"schema": 2, "entries": {
+"web": {"etymology":["Clipping of English website."],"pos":[{"name":"Noun","senses":[{"gloss":["website"],"examples":[{"vi":"tạo một con web","en":"to create a website"}]}]}]},
+"w": {"etymology":["Probably calque of French w."],"pos":[{"name":"Letter","senses":[{"gloss":["w"]}]}],"usage_notes":[["This letter is not recognized as a letter of the Vietnamese alphabet."],["This letter is used in words that are foreign to the Vietnamese language."]]},
+"word by word": {"etymology":["Ungrammatically borrowed from English word for word."],"pos":[{"name":"Adverb","senses":[{"gloss":["word for word, verbatim"],"examples":[{"vi":"Đoạn này nghe cứ như được dịch word by word ấy.","en":"This text sounds like it was translated word for word."}]}]}]},
+"wibu": {"etymology":["From English weeaboo."],"pos":[{"name":"Noun","senses":[{"gloss":["weeaboo"],"labels":["slang"]}]}]}
+}}

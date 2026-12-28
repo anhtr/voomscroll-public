@@ -1,0 +1,12 @@
+{"schema": 2, "entries": {
+"ớt": {"etymology":["From Proto-Vietic *ʔəːt."],"pos":[{"name":"Noun","senses":[{"gloss":["tailed pepper, cubeb (Piper cubeba)"],"labels":["obsolete"]},{"gloss":["chili pepper"]},{"gloss":["capsicum"],"labels":["by extension"]}]}]},
+"ớt chỉ thiên": {"etymology":[{"vi":"ớt"}," (“chili”) + ",{"vi":"chỉ thiên"}," (“skyward”), calque of Chinese ",{"han":"指天椒"}," (facing heaven pepper)."],"pos":[{"name":"Noun","senses":[{"gloss":["facing heaven pepper (Capsicum annuum)"]}]}]},
+"ớt hiểm": {"etymology":[{"vi":"ớt"}," + ",{"vi":"hiểm"},"."],"pos":[{"name":"Noun","senses":[{"gloss":["hot chili pepper"]}]}]},
+"ớt đỏ": {"pos":[{"name":"Noun","senses":[{"gloss":["red chili"]}]}]},
+"ớt xanh": {"etymology":[{"vi":"ớt"}," + ",{"vi":"xanh"},"."],"pos":[{"name":"Noun","senses":[{"gloss":["green pepper (may refer to either green chili or green bell pepper)"]}]}]},
+"ớt bột": {"etymology":[{"vi":"ớt"}," (“chili pepper”) + ",{"vi":"bột"}," (“powder”)."],"pos":[{"name":"Noun","senses":[{"gloss":["chili powder"],"syn":["bột ớt"]}]}]},
+"ớt chuông": {"etymology":[{"vi":"ớt"}," + ",{"vi":"chuông"},", calque of English bell pepper."],"pos":[{"name":"Noun","senses":[{"gloss":["bell pepper"],"syn":["ớt ngọt"]}]}]},
+"ớn": {"pos":[{"name":"Verb","senses":[{"gloss":["to be sickening for (cold, flu, etc.)"]},{"gloss":["to be fed up with; to be sick of"]},{"gloss":["to be scared of; to fear"],"labels":["southern Vietnam"]}]}]},
+"ớ": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ơ in sắc tone"]}]}]},
+"ới": {"pos":[{"name":"Interjection","senses":[{"gloss":["exclamation of complaint or warning"]}]},{"name":"Verb","senses":[{"gloss":["to call out"]}]}]}
+}}

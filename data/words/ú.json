@@ -1,0 +1,17 @@
+{"schema": 2, "entries": {
+"úy": {"etymology":["Sino-Vietnamese word from ",{"han":"尉"},"."],"notes":[["also spelled ",{"vi":"uý"}]],"pos":[{"name":"Noun","senses":[{"gloss":["officer; company grade officer (higher than ",{"vi":"sĩ"}," but lower than ",{"vi":"tá"},")"]}]}]},
+"út": {"etymology":["From Proto-Vietic *ʔuːc."],"pos":[{"name":"Adjective","senses":[{"gloss":["lastborn; youngest"],"examples":[{"vi":"con út","en":"the youngest child"},{"vi":"em út","en":"the youngest sibling"}],"ant":["cả"]}]},{"name":"Pronoun","senses":[{"gloss":["you, my youngest sibling"],"labels":["southern Vietnam","familiar"]},{"gloss":["you, my youngest uncle or aunt"],"labels":["southern Vietnam","familiar"]},{"gloss":["he/him/she/her, my youngest uncle or aunt"],"labels":["southern Vietnam","familiar"]}]}]},
+"út nam": {"etymology":[{"vi":"út"}," (“youngest”) + ",{"vi":"nam"}," (“male”), modeled after ",{"vi":"trưởng nam"}," and ",{"vi":"thứ nam"},"."],"pos":[{"name":"Noun","senses":[{"gloss":["the youngest son"],"labels":["formal","chiefly","on wedding invitation cards or at weddings"]}]}]},
+"út nữ": {"etymology":[{"vi":"út"}," (“youngest”) + ",{"vi":"nữ"}," (“female”), modeled after ",{"vi":"trưởng nữ"}," and ",{"vi":"thứ nữ"},"."],"pos":[{"name":"Noun","senses":[{"gloss":["the youngest daughter"],"labels":["formal","chiefly","on wedding invitation cards or at weddings"]}]}]},
+"úp": {"etymology":["Cognate with Arem ʔʊːp (\"to cover, to lid\")."],"pos":[{"name":"Verb","senses":[{"gloss":["to upturn; to turn over"]},{"gloss":["to cover (by using a lid); to lid"]}]}]},
+"ú": {"pos":[{"name":"Adjective","senses":[{"gloss":["fat"],"labels":["colloquial"]}]}]},
+"ú tim": {"pos":[{"name":"Noun","senses":[{"gloss":["hide and seek"],"syn":["trốn tìm"]}]}]},
+"úng": {"pos":[{"name":"Adjective","senses":[{"gloss":["rotten due to water"]},{"gloss":["waterlogged"]}]}]},
+"úa": {"pos":[{"name":"Adjective","senses":[{"gloss":["sear, withered"]}]},{"name":"Verb","senses":[{"gloss":["to wither"]}]}]},
+"úa tàn": {"etymology":[{"vi":"úa"}," + ",{"vi":"tàn"},"."],"pos":[{"name":"Verb","senses":[{"gloss":["to wither; to wilt"]},{"gloss":["to fade; to decay"],"examples":[{"vi":"Phải làm sao đây khi những dấu son một thời đã úa tàn theo tháng năm.","en":"What should I have to even bother when my charms of the past have faded along the time?"}]}]}]},
+"ú ớ": {"etymology":["Onomatopoeic."],"pos":[{"name":"Verb","senses":[{"gloss":["to mumble unintelligibly; to babble"]},{"gloss":["to hem and haw"]}]}]},
+"úy lạo": {"etymology":["Sino-Vietnamese word from ",{"han":"慰勞"},"."],"notes":[["also spelled ",{"vi":"uý lạo"}]],"pos":[{"name":"Verb","senses":[{"gloss":["to express sympathy (for someone who suffers hardship due to their profession)"]},{"gloss":["to recognize achievement, to acknowledge service rendered"]}]}]},
+"úi": {"pos":[{"name":"Interjection","senses":[{"gloss":["An expression of surprise"],"labels":["central Vietnam","southern Vietnam"]}]}]},
+"úm ba la xì bùa": {"pos":[{"name":"Interjection","senses":[{"gloss":["abracadabra"],"labels":["occult"]}]}]},
+"ún": {"pos":[{"name":"Noun","senses":[{"gloss":["younger sibling"],"labels":["certain lects of","Thanh Hoá"],"syn":["tam","em"]}]}]}
+}}

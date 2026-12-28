@@ -1,0 +1,16 @@
+{"schema": 2, "entries": {
+"ê": {"pos":[{"name":"Noun","etymology":["Borrowed from Portuguese ê."],"senses":[{"gloss":["The name of the Latin-script letter Ê."]}]},{"name":"Interjection","senses":[{"gloss":["hey (exclamation to get attention)"]},{"gloss":["hey (protest or reprimand)"]}]},{"name":"Verb","senses":[{"gloss":["to read loudly and unceasingly"]}]},{"name":"Adjective","senses":[{"gloss":["numb"]}]}]},
+"ê a": {"pos":[{"name":"Verb","senses":[{"gloss":["to read aloud without much understanding of the content"],"labels":["transitive"]}]}]},
+"êm": {"pos":[{"name":"Adjective","senses":[{"gloss":["soft and comfortable"],"examples":[{"vi":"Ghế này ngồi êm nè!","en":"This couch is real soft!"}]},{"gloss":["calm"],"examples":[{"vi":"êm tai","en":"pleasant to the ears"},{"vi":"Xe chạy êm ghê, đi đường xấu mà không xóc mấy.","en":"This car is running really well, we're on a bad road but there're not really a lot of shocks."}]}]}]},
+"ê hề": {"pos":[{"name":"Adjective","senses":[{"gloss":["in great abundance to the point that one feels unable to use all of said abundant thing"],"labels":["colloquial"]}]}]},
+"ê ẩm": {"etymology":["Reduplication of ",{"vi":"ê"},"."],"pos":[{"name":"Adjective","senses":[{"gloss":["dully painful"]}]}]},
+"êm ả": {"etymology":["Reduplication of ",{"vi":"êm"},"."],"pos":[{"name":"Adjective","senses":[{"gloss":["quiet, peaceful"]}]}]},
+"êm ấm": {"etymology":[{"vi":"êm"}," + ",{"vi":"ấm"},"."],"pos":[{"name":"Adjective","senses":[{"gloss":["harmonious; peaceful; tranquil"],"labels":["of family, life, etc."]}]}]},
+"êm ái": {"pos":[{"name":"Adjective","senses":[{"gloss":["melodious, sweet, mild"]}]}]},
+"êm dịu": {"etymology":[{"vi":"êm"}," + ",{"vi":"dịu"},"."],"pos":[{"name":"Adjective","senses":[{"gloss":["sweet; gentle; soothing"]}]}]},
+"êm đềm": {"pos":[{"name":"Adjective","senses":[{"gloss":["quiet; calm; peaceful; serene; tranquil"],"examples":[{"vi":"quang cảnh êm đềm","en":"a peaceful landscape"}],"syn":["êm ả","yên ả"]}]}]},
+"ê chề": {"pos":[{"name":"Adjective","senses":[{"gloss":["weary of unending humiliation and hardship"]},{"gloss":["ashamed"],"examples":[{"vi":"ê chề cái mặt","en":"shamefaced"}]}]}]},
+"êtanol": {"pos":[{"name":"Noun","senses":[{"gloss":["ethanol"]}]}]},
+"êu": {"pos":[{"name":"Adjective","senses":[{"gloss":["ugly"],"labels":["colloquial"]}]},{"name":"Interjection","senses":[{"gloss":["eww!"]}]}]},
+"êkip": {"etymology":["Borrowed from French équipe (“team”)."],"notes":[["alternative form of ",{"vi":"ê-kíp"}]],"pos":[{"name":"Noun","senses":[{"gloss":["crew"],"labels":["television","film"]}]}]}
+}}

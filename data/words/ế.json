@@ -1,0 +1,7 @@
+{"schema": 2, "entries": {
+"ếch": {"etymology":["From Proto-Vietic *ʔeːk, probably of onomatopoeic origin."],"pos":[{"name":"Noun","senses":[{"gloss":["a frog"]}]}]},
+"ếch giun": {"etymology":[{"vi":"ếch"}," (“frog”) + ",{"vi":"giun"}," (“worm”)."],"pos":[{"name":"Noun","senses":[{"gloss":["a Ceylon caecilian (Ichthyophis glutinosus)"]}]}]},
+"ếch ngồi đáy giếng": {"etymology":["Calque of Chinese ",{"han":"井底之蛙"},"; literally \"a frog that sits at the bottom of a well\"."],"pos":[{"name":"Noun","senses":[{"gloss":["a person who likes judging their surroundings out of ignorance"],"labels":["idiomatic"]}]}]},
+"ế": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ê in sắc tone"]}]},{"name":"Adjective","etymology":["Cognate with Muong ể."],"senses":[{"gloss":["unmarketable; unsalable; unable to find customers; sluggish"],"labels":["of goods, shop, or restaurant"]},{"gloss":["past the usual age for marriage but still unmarried or single; on the shelf"],"labels":["colloquial","of people"],"examples":[{"vi":"ế chồng","en":"(of a woman) to be on the shelf"}]}]}]},
+"ế ẩm": {"etymology":["Reduplication of ",{"vi":"ế"},"."],"pos":[{"name":"Adjective","senses":[{"gloss":["selling poorly; unable to find customers; unmarketable"]}]}]}
+}}

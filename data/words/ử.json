@@ -1,0 +1,5 @@
+{"schema": 2, "entries": {
+"ử": {"pos":[{"name":"Letter","senses":[{"gloss":["The letter ",{"vi":"ư"}," in hỏi tone."]}]}]},
+"ửng": {"pos":[{"name":"Verb","senses":[{"gloss":["to blush (to become red)"],"labels":["of cheeks"]}]}]},
+"ửng hồng": {"etymology":[{"vi":"ửng"}," + ",{"vi":"hồng"},"."],"pos":[{"name":"Adjective","senses":[{"gloss":["beautifully rosy red"]}]}]}
+}}
